@@ -1,0 +1,1 @@
+{"description":"スライムリー｜SNS風情報まとめ（PWA＋自動更新）","engines":{"node":">=20"},"name":"slimery","private":true,"scripts":{"serve":"python3 -m http.server 8000","test":"node tests/test-update.mjs","update":"node scripts/update.mjs","update:mock":"node scripts/update.mjs --mock --out /tmp/slimery-data-mock.json"},"type":"module","version":"1.0.0"}
