@@ -21,7 +21,7 @@ const BATCH=6, AD_INTERVAL=6; // 自社広告は6件ごと（PRカードを1件�
 const HOUSE_ADS=[
  {title:"モンスターズゴッド",text:"モンスターを育成・配合して、自分だけの最強モンスターを目指す育成ゲーム。",url:"https://monsters-god.app20261208.workers.dev/",icon:"https://monsters-god.app20261208.workers.dev/icons/icon-192.png"},
  {title:"ぷにっと全消し！パズるんだ",text:"一手でぜんぶ消す、モンスター集めパズル。",url:"https://pazurunda.app20261208.workers.dev/",icon:"https://pazurunda.app20261208.workers.dev/icons/icon-192.png"},
- {title:"ショートゲーム ぽよっとスライム",text:"スワイプするだけ。10〜15秒のミニゲーム42個、文字なしで遊べる。",url:"https://skc-s.github.io/Short-Game-Poyotto-Slime/",icon:"https://skc-s.github.io/Short-Game-Poyotto-Slime/assets/icon-192.png"},
+ {title:"ショートゲーム ぽよっとスライム",text:"スワイプするだけ。10〜15秒のミニゲーム42個。直感的な簡単操作で誰でも楽しく遊べちゃう！",url:"https://skc-s.github.io/Short-Game-Poyotto-Slime/",icon:"https://skc-s.github.io/Short-Game-Poyotto-Slime/assets/icon-192.png"},
  {title:"Free App Store",text:"無料のゲームと便利アプリをまとめたストア。",url:"https://skc-s.github.io/Free-App-Store/",icon:"https://skc-s.github.io/Free-App-Store/icons/icon-192.png"},
  {title:"ぐるっと捕獲！ほしのかけらモンスターズ",text:"ぐるっと捕獲して、配合して育てるモンスター育成RPG。",url:"https://hoshimon.app20261208.workers.dev/",icon:"https://hoshimon.app20261208.workers.dev/icon-192.png"},
 ];
@@ -74,11 +74,9 @@ function visibleKeys(){
 }
 function houseAdHTML(ad){
   return `<article class="card houseAd">
-   <div class="leftCol"><a class="houseAdIcon" href="${esc(ad.url)}" target="_blank" rel="noopener"><img src="${esc(ad.icon)}" alt="" loading="lazy"></a>
-     <div class="leftSpacer"></div>
-     <span class="pill adBadge">PR</span></div>
+   <div class="leftCol"><a class="houseAdIcon" href="${esc(ad.url)}" target="_blank" rel="noopener"><img src="${esc(ad.icon)}" alt="" loading="lazy"></a></div>
    <div class="mainCol">
-     <div class="meta"><span class="tag">おすすめ</span></div>
+     <div class="meta"><span class="tag">おすすめ</span><span class="tag adBadge">PR</span></div>
      <p class="adTitle">${esc(ad.title)}</p>
      <p class="headline">${esc(ad.text)}</p>
      <a class="adBtn" href="${esc(ad.url)}" target="_blank" rel="noopener">開く</a>
