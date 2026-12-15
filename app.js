@@ -82,10 +82,13 @@ function houseAdHTML(ad){
      <a class="adBtn" href="${esc(ad.url)}" target="_blank" rel="noopener">開く</a>
    </div></article>`;
 }
-function cardHTML(t){
+function cardHTML(t,i){
   const meta=GENRE_META[t.category]||{color:"#b8ecd2"};
   const label=(DATA.categories.find(c=>c.key===t.category)||{}).label||t.category;
   const img=imageFor(t);
+  /* 最初の3件は開いた画面に見えるので即読み込み(eager)。それ以外は遅延読み込み(lazy) */
+  const eager=i<3;
+  const imgAttrs=eager?'loading="eager" fetchpriority="high"':'loading="lazy"';
   return `<article class="card" data-url="${esc(t.sourceUrl)}">
    <div class="leftCol"><div class="genreSlime">${slimeSVG(meta.color,meta.accessory)}</div>
      <div class="leftSpacer"></div>
@@ -99,7 +102,7 @@ function cardHTML(t){
      <button class="expand">さらに表示</button>
      <p class="headline">${esc(t.headline)}</p>
      <a class="source" href="${esc(t.sourceUrl)}" target="_blank" rel="noopener">${esc(t.sourceName||t.sourceUrl)}</a>
-     ${img?`<figure><img loading="lazy" decoding="async" src="${esc(img.url)}" alt=""
+     ${img?`<figure><img ${imgAttrs} decoding="async" src="${esc(img.url)}" alt=""
         onerror="this.closest('figure').remove()">
        <figcaption>${img.generic?"イメージ画像":"画像"}: ${esc(img.credit||"")} / ${esc(img.license||"")}
        ${img.pageUrl?`・<a href="${esc(img.pageUrl)}" target="_blank" rel="noopener">Wikimedia Commons</a>`:""}</figcaption></figure>`:""}
@@ -120,7 +123,7 @@ function renderFeed(reset=true){
   const slice=list.slice(0,shown+BATCH); shown=slice.length;
   let html="";
   slice.forEach((t,i)=>{
-    html+=cardHTML(t);
+    html+=cardHTML(t,i);
     if((i+1)%AD_INTERVAL===0){ // 6件ごとに自社広告を1件（最初の画面は話題だけ）
       const ad=HOUSE_ADS[Math.floor((i+1)/AD_INTERVAL-1)%HOUSE_ADS.length];
       html+=houseAdHTML(ad);
