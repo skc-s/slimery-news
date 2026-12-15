@@ -8,6 +8,7 @@ import path from "node:path";
 import {
   parseFeed, isListingUrl, applySelectionRules, enforceGlobalExtraCap,
   dedupeCrossGenre, isSameEvent, isAllowedLicense, isExcludedImageTitle,
+  matchesImageTitle,
   assembleData, validateData, callGemini, findCommonsImage, runUpdate, CATEGORIES,
 } from "../scripts/update.mjs";
 
@@ -139,6 +140,41 @@ const silent = () => {};
   ok("Commons画像検索（空応答リトライ・NC除外・クレジット保存）");
 }
 
+/* --- 画像タイトルと主題の一致チェック --- */
+{
+  // 2026-12-15の実例：まどマギ記事に別キャラの絵、ゴールデンカムイ記事にSAOポスターがついた
+  assert.equal(matchesImageTitle("Anime Girl upright version.jpg", "Madoka Magica"), false);
+  assert.equal(matchesImageTitle("SAO Movie signature poster 20180303 plaque.jpg", "Golden Kamuy"), false);
+  assert.equal(matchesImageTitle("Madoka Magica cosplay at Anime Expo.jpg", "Madoka Magica"), true);
+  assert.equal(matchesImageTitle("IPhone models.jpg", "iPhone 17"), true);
+  assert.equal(matchesImageTitle("Smartphone desk.jpg", "smartphone"), true);
+  ok("画像タイトルと主題の一致チェック（無関係な画像を弾く）");
+}
+
+/* --- Commons検索：主題と合わない候補を飛ばす --- */
+{
+  const fetchImpl = async () => ({ ok: true, status: 200, json: async () => ({ query: { pages: {
+    1: { title: "File:Anime Girl upright version.jpg", index: 1, imageinfo: [{ mime: "image/jpeg",
+      extmetadata: { LicenseShortName: { value: "CC BY-SA 3.0" }, Artist: { value: "Niabot" } } }] },
+    2: { title: "File:Madoka Magica cosplay at Anime Expo.jpg", index: 2, imageinfo: [{ mime: "image/jpeg",
+      extmetadata: { LicenseShortName: { value: "CC BY 4.0" }, Artist: { value: "Cosplayer" } } }] },
+  } } }) });
+  const img = await findCommonsImage("Madoka Magica", { fetchImpl, sleepImpl: async () => {}, log: silent });
+  assert.ok(img.url.includes("Madoka%20Magica%20cosplay%20at%20Anime%20Expo.jpg"));
+  ok("Commons画像検索（主題と合わない候補を飛ばして合う画像を選ぶ）");
+}
+
+/* --- Commons検索：合う候補がなければnull（デフォルト画像に任せる） --- */
+{
+  const fetchImpl = async () => ({ ok: true, status: 200, json: async () => ({ query: { pages: {
+    1: { title: "File:SAO Movie signature poster 20180303 plaque.jpg", index: 1, imageinfo: [{ mime: "image/jpeg",
+      extmetadata: { LicenseShortName: { value: "CC BY-SA 4.0" }, Artist: { value: "Solomon203" } } }] },
+  } } }) });
+  const img = await findCommonsImage("Golden Kamuy", { fetchImpl, sleepImpl: async () => {}, log: silent });
+  assert.equal(img, null);
+  ok("Commons画像検索（合う候補がなければnullを返す）");
+}
+
 /* --- Gemini 429バックオフ --- */
 {
   let calls = 0;
@@ -209,8 +245,10 @@ function mockFetchFactory({ failGenres = new Set(), failAll = false } = {}) {
   return async (url) => {
     const u = String(url);
     if (u.includes("commons.wikimedia.org")) {
+      // クエリの主題を含むタイトルを返す（主題チェックを素通りさせるため）
+      const q = new URL(u).searchParams.get("gsrsearch")?.replace("filetype:bitmap ", "") || "subject";
       return { ok: true, status: 200, json: async () => ({ query: { pages: {
-        1: { title: "File:Subject photo.jpg", index: 1, imageinfo: [{ mime: "image/jpeg",
+        1: { title: `File:${q} photo.jpg`, index: 1, imageinfo: [{ mime: "image/jpeg",
           extmetadata: { LicenseShortName: { value: "CC0" }, Artist: { value: "作者" } } }] },
       } } }) };
     }
