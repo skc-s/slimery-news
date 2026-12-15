@@ -190,10 +190,8 @@ async function init(){
   // 無限スクロール（sentinelは高さ0の空divのため、少し手前で発火させる）
   new IntersectionObserver(es=>{if(es[0].isIntersecting&&shown<visibleTopics().length)renderFeed(false);},{rootMargin:"300px"})
     .observe($("#sentinel"));
-  // ヘッダーはスクロール量に比例して隠れ、最上部付近でのみ戻る
-  const sc=$("#scroller"),bar=$("#topbar");let ticking=false;
-  sc.addEventListener("scroll",()=>{if(ticking)return;ticking=true;requestAnimationFrame(()=>{
-    bar.style.transform=`translate3d(0,${-Math.min(sc.scrollTop,bar.offsetHeight)}px,0)`;ticking=false;});},{passive:true});
+  // ヘッダーはページと一緒にスクロールする（JSでのtransform移動はカクつきと残像の原因になるため廃止）
+  const sc=$("#scroller");
   // 横スワイプでジャンル切替 / 引っ張って更新
   let sx=0,sy=0,pulling=false;
   sc.addEventListener("touchstart",e=>{sx=e.touches[0].clientX;sy=e.touches[0].clientY;

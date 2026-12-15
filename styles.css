@@ -8,7 +8,7 @@ body[data-font="xsmall"]{--body:12.5px;--meta:11px}body[data-font="small"]{--bod
 body[data-font="standard"]{--body:15.5px;--meta:12.5px}body[data-font="large"]{--body:17px;--meta:13.5px}
 body[data-font="xlarge"]{--body:19px;--meta:15px}
 #app{max-width:640px;margin:0 auto;height:100dvh;display:flex;flex-direction:column;position:relative}
-#topbar{position:absolute;top:0;left:0;right:0;z-index:20;background:var(--surface);border-bottom:1px solid var(--border);will-change:transform}
+#topbar{position:static;z-index:20;background:var(--surface);border-bottom:1px solid var(--border)}
 body[data-bg="gradient"] #topbar{background:linear-gradient(180deg,#eafff3,#e9f7ef)}
 .titlebar{display:flex;align-items:center;gap:10px;padding:8px 14px 4px}
 .titlebar h1{font-size:19px;margin:0;line-height:1.2}.titlebar p{margin:0;font-size:11px;color:var(--muted)}
@@ -18,7 +18,7 @@ body[data-bg="gradient"] #topbar{background:linear-gradient(180deg,#eafff3,#e9f7
 #genreTabs::-webkit-scrollbar{display:none}
 #genreTabs button{flex:none;border:1px solid var(--border);background:transparent;color:var(--muted);border-radius:999px;padding:5px 11px;font-size:12.5px;cursor:pointer}
 #genreTabs button.active{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:700}
-#scroller{flex:1;overflow-y:auto;padding-top:104px;overscroll-behavior-y:contain}
+#scroller{flex:1;overflow-y:auto;overscroll-behavior-y:contain}
 #sentinel{min-height:8px} /* 無限スクロールの番兵。高さ0だと一番下の記事の後ろにぴったり付いて画面内に入らず、IntersectionObserverが発火しないため */
 #pullHint{text-align:center;font-size:11px;color:var(--muted);height:0;overflow:hidden;transition:height .15s}
 .card{display:flex;gap:10px;padding:12px 14px;border-bottom:1px solid var(--border)}
@@ -67,3 +67,7 @@ body[data-bg="gradient"] .overlay{background:linear-gradient(180deg,#eafff3,#e3f
 #infoBody{font-size:14px;line-height:1.8}
 #toast{position:absolute;left:50%;bottom:76px;transform:translateX(-50%);background:rgba(20,40,32,.9);color:#fff;font-size:12.5px;padding:8px 16px;border-radius:999px;opacity:0;pointer-events:none;transition:opacity .2s;z-index:40;white-space:nowrap}
 #toast.show{opacity:1}
+@media (min-width:900px){
+  body{background:#eef4f0}
+  #app{max-width:720px;box-shadow:0 0 0 1px var(--border),0 12px 40px rgba(20,40,32,.12)}
+}
