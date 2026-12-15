@@ -181,8 +181,8 @@ async function init(){
   saved=saved.filter(t=>validKeys.includes(t.category));store.set("saved",saved);
   if(genre!=="all"&&!validKeys.includes(genre))genre="all";
   applySettings();renderTabs();renderFeed();renderSettings();
-  // 無限スクロール
-  new IntersectionObserver(es=>{if(es[0].isIntersecting&&shown<visibleTopics().length)renderFeed(false);})
+  // 無限スクロール（sentinelは高さ0の空divのため、少し手前で発火させる）
+  new IntersectionObserver(es=>{if(es[0].isIntersecting&&shown<visibleTopics().length)renderFeed(false);},{rootMargin:"300px"})
     .observe($("#sentinel"));
   // ヘッダーはスクロール量に比例して隠れ、最上部付近でのみ戻る
   const sc=$("#scroller"),bar=$("#topbar");let ticking=false;
