@@ -1,0 +1,300 @@
+{
+  "editionDate": "2026-12-15",
+  "categories": [
+    {
+      "key": "mobile",
+      "label": "スマホ・タブレット"
+    },
+    {
+      "key": "pc",
+      "label": "パソコン"
+    },
+    {
+      "key": "gadget",
+      "label": "ガジェット"
+    },
+    {
+      "key": "game",
+      "label": "ゲーム"
+    },
+    {
+      "key": "anime",
+      "label": "アニメ"
+    },
+    {
+      "key": "manga",
+      "label": "漫画"
+    }
+  ],
+  "topics": [
+    {
+      "category": "mobile",
+      "editionDate": "2026-12-15",
+      "headline": "36万円の折りたたみiPhone Duo、1カ月使った感想",
+      "hot": false,
+      "id": 20,
+      "image": {
+        "credit": "Google",
+        "generic": true,
+        "license": "CC BY 3.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Foldable_Smartphones.jpg",
+        "sourceName": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Foldable_Smartphones.jpg?width=640"
+      },
+      "priority": 78,
+      "publishedAt": null,
+      "sourceName": "news.infoseek.co.jp",
+      "sourceUrl": "https://news.infoseek.co.jp/article/president_124101/",
+      "summary": "36万4800円からの折りたたみiPhone Duo、1カ月使うと困る点も見えたみたい！2026年10月に出たApple初の折りたたみで、薄いことと大きな画面が売りだね。予約の直後から品薄になるくらい人気で、2つのアプリを並べて見られるのも便利みたい。でも60代のスマホにくわしい人が使ってみたら、困る点がいくつかあったそうだよ。弱いところのくわしい感想は、元記事で読めるよ。",
+      "tag": "その他"
+    },
+    {
+      "category": "mobile",
+      "editionDate": "2026-12-15",
+      "headline": "2027年にiPhoneが6種類？ 20周年の大きな噂",
+      "hot": false,
+      "id": 19,
+      "image": null,
+      "priority": 68,
+      "publishedAt": "2026-12-14",
+      "sourceName": "ain.ua",
+      "sourceUrl": "https://ain.ua/2026/12/14/apple-gotuje-rekordnu-kilkist-novinok-do-20-riccia-iphone/",
+      "summary": "2027年にiPhoneが6種類も出るかもって、まだ噂の話だよ！公式の発表はまだなくて、iPhoneが20年になる年に新しいiPadも3種類出るという話みたい。6種類もあると、大きさや色で迷いそうだね……。決まった話として見ないでね。",
+      "tag": "噂・リーク"
+    },
+    {
+      "category": "pc",
+      "editionDate": "2026-12-15",
+      "headline": "マウス、約1.68kgの16型DAIV Z6を発売",
+      "hot": false,
+      "id": 30,
+      "image": null,
+      "priority": 57,
+      "publishedAt": null,
+      "sourceName": "news.mynavi.jp",
+      "sourceUrl": "https://news.mynavi.jp/techplus/article/20261214-5544270/",
+      "summary": "47万9800円（税込）からだけど、16型で約1.68kgならかばんに入れやすくて助かりますね。マウスのDAIV Z6（GeForce RTX 5070モデル）は12月14日から売り始めていて、Core Ultra 9 285HとGeForce RTX 5070が入っています。厚さも約19mmです。値段は軽くないので、作業やゲームに強い部品が要る人向けですね。",
+      "tag": "発売"
+    },
+    {
+      "category": "game",
+      "editionDate": "2026-12-15",
+      "headline": "グランド・セフト・オートVIが大賞、新作発表は64件",
+      "hot": true,
+      "id": 23,
+      "image": null,
+      "priority": 86,
+      "publishedAt": null,
+      "sourceName": "note.com",
+      "sourceUrl": "https://note.com/game_hakken_lab/n/n65e555aa89a4",
+      "summary": "『グランド・セフト・オートVI』がGame of the Yearを取って、合わせて8部門で賞を受けたよ！日本時間12月11日に開かれたThe Game Awards 2026での話だね。会場では新作の発表や新しい映像が次々に出て、全部で64件もあったみたい。64件は見落としそうだから、気になる15本の名前が元記事にまとまってるのは助かるね。",
+      "tag": "発表"
+    },
+    {
+      "category": "game",
+      "editionDate": "2026-12-15",
+      "headline": "今週発売の新作ゲーム、白銀の城は12月14日予定",
+      "hot": false,
+      "id": 24,
+      "image": null,
+      "priority": 63,
+      "publishedAt": null,
+      "sourceName": "news.infoseek.co.jp",
+      "sourceUrl": "https://news.infoseek.co.jp/article/inside_192607/",
+      "summary": "『白銀の城』は12月14日予定、今週の新作リストがにぎやかだね！日本と北米で今週出る新作のまとめには、『コマンドス オリジンズ デラックスエディション』『桃源暗鬼 Crimson Inferno』『THE FIRST ZOMBIE』も入ってるよ。『Yooka-Laylee and the Impossible Lair: Definitive Edition』まであるから、名前を見るだけでも今週の顔ぶれが分かるね。それぞれの発売日は元記事の一覧で確かめられるよ。",
+      "tag": "発売"
+    },
+    {
+      "category": "anime",
+      "editionDate": "2026-12-15",
+      "headline": "「春の嵐とモンスター」が2027年にアニメ化",
+      "hot": false,
+      "id": 22,
+      "image": null,
+      "priority": 65,
+      "publishedAt": "2026-12-14",
+      "sourceName": "www.animenewsnetwork.com",
+      "sourceUrl": "https://www.animenewsnetwork.com/news/2026-12-14/spring-storm-and-monster-manga-gets-tv-anime/.244777",
+      "summary": "みつばちみゆきさんの「春の嵐とモンスター」が2027年にテレビアニメ化、待ってた……！角川が14日に知らせを出して、短い映像や絵も見られるみたいだよ。声優さんや作る人たちの名前も出ているから、好きな場面がどんな声と絵で動くのか想像しちゃうね。",
+      "tag": "発表"
+    },
+    {
+      "category": "manga",
+      "editionDate": "2026-12-15",
+      "headline": "今週は「ジョジョ」10巻など新刊が約400作品出るよ",
+      "hot": false,
+      "id": 26,
+      "image": null,
+      "priority": 71,
+      "publishedAt": null,
+      "sourceName": "mantan-web.jp",
+      "sourceUrl": "https://mantan-web.jp/article/20261211dog00m200042000a.html",
+      "summary": "12月14日から19日に出る主な漫画、約400作品もあるみたい……。荒木飛呂彦さんのThe JOJOLands 10巻、「ジョジョ」第9部も入っていて目を引くね。テレビアニメ化で話題の「ブラックナイトパレード」や、高橋留美子さんの「MAO」もあるよ。約400作品から選ぶ週は、積ん読が増えそうで少しこわい……。",
+      "tag": "発売"
+    },
+    {
+      "category": "manga",
+      "editionDate": "2026-12-15",
+      "headline": "「エクソシストのキヨシくん」がテレビアニメになるよ",
+      "hot": false,
+      "id": 25,
+      "image": null,
+      "priority": 64,
+      "publishedAt": null,
+      "sourceName": "nicomanga.com",
+      "sourceUrl": "https://nicomanga.com/news/920088254883395",
+      "summary": "戦いと笑いが合わさった「エクソシストのキヨシくん」が、テレビアニメになるみたい……。知らせは12月14日にTOHO animationから出たよ。もとはShouichi Usuiさんの漫画で、少し前からSNSで数えるような知らせも出ていたね。戦いの迫力と笑いの間合いが、動く絵でどうなるか見たいなあ。",
+      "tag": "発表"
+    },
+    {
+      "category": "manga",
+      "editionDate": "2026-12-15",
+      "headline": "小説「Yaebuki Kikan」が漫画に、12月25日から",
+      "hot": false,
+      "id": 27,
+      "image": null,
+      "priority": 52,
+      "publishedAt": "2026-12-13",
+      "sourceName": "www.animenewsnetwork.com",
+      "sourceUrl": "https://www.animenewsnetwork.com/news/2026-12-13/asato-asato-yaebuki-kikan-novels-get-manga-adaptation/.244739",
+      "summary": "12月25日から、小説「Yaebuki Kikan」が漫画で始まるよ……。Asato Asatoさんの作品で、その日に出る「Comp Ace」2027年2月号から読めるみたい。知らせは11月26日にKadokawaなどから出ていたよ。もとの話の空気感が絵でどう広がるのか、静かに読みたいなあ。",
+      "tag": "発表"
+    }
+  ],
+  "pool": [],
+  "defaultImages": {
+    "anime": [
+      {
+        "credit": "Schezar",
+        "file": "View_of_the_Escalators_on_the_1st_Floor_of_the_Hynes_Convention_Center_during_Anime_Boston_2013.jpg",
+        "license": "CC BY 2.0"
+      },
+      {
+        "credit": "Rhododendrites",
+        "file": "Cosplay_at_NYCC_(60431).jpg",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "credit": "Basile Morin",
+        "file": "Claw_cranes_with_kawaii_stuffed_mascots_and_a_woman_playing,_Akihabara,_Chiyoda,_Tokyo,_Japan.jpg",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "credit": "Jack145945",
+        "file": "Anime_expo_2022_Convention_Opening.jpg",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "gadget": [
+      {
+        "credit": "Crew",
+        "file": "Smartwatch-828786.jpg",
+        "license": "CC0"
+      },
+      {
+        "credit": "Florian Fuchs/Wikipedia/CC-BY-SA 3.0",
+        "file": "Bose_QuietComfort_25_Acoustic_Noise_Cancelling_Headphones_with_Carry_Case.jpg",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "credit": "Mr.ちゅらさん",
+        "file": "GE_Digital_Camera_X5.jpg",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "credit": "Maurizio Pesce from Milan, Italia",
+        "file": "Android_Wear_Smartwatch-_LG_G_Watch_(15051419582).jpg",
+        "license": "CC BY 2.0"
+      }
+    ],
+    "game": [
+      {
+        "credit": "Crisco 1492",
+        "file": "Nintendo_Switch_2_in_Docking_Console.jpg",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "credit": "GuiltyGearFan37",
+        "file": "Mazinger_Z_arcade_cabinet_2026-08-14.jpg",
+        "license": "CC0"
+      },
+      {
+        "credit": "Fahmirayan",
+        "file": "Landscape_pixel_art.png",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "credit": "Evan-Amos",
+        "file": "Nintendo-Switch-Console-Docked-wJoyConRB.jpg",
+        "license": "Public domain"
+      }
+    ],
+    "manga": [
+      {
+        "credit": "Hyppolyte de Saint-Rambert",
+        "file": "Manga_museum_visite.jpg",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "credit": "© VulcanSphere / Wikimedia Commons / CC BY 4.0",
+        "file": "Big_Bad_Wolf_Books_Jakarta_2017_Manga_and_Comic_section.jpg",
+        "license": "CC BY 4.0"
+      },
+      {
+        "credit": "Vanvelthem Cédric",
+        "file": "Manga_technique_-_Drawing_-_Belgotaku_01.jpg",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "credit": "RPI2026F1",
+        "file": "RPI_Bookstore_05.png",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "mobile": [
+      {
+        "credit": "Ka Kit Pang",
+        "file": "IPhone_models.jpg",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "credit": "Google",
+        "file": "Foldable_Smartphones.jpg",
+        "license": "CC BY 3.0"
+      },
+      {
+        "credit": "Dennis Cortés cortes",
+        "file": "Black_smartphone_in_hand_(Unsplash).jpg",
+        "license": "CC0"
+      },
+      {
+        "credit": "KK IN HK",
+        "file": "Tablet_computer.jpg",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "pc": [
+      {
+        "credit": "Benh LIEU SONG",
+        "file": "Laptop_computer.jpeg",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "credit": "Syced",
+        "file": "Student_using_desktop_computer_at_CIJEF_in_2004.jpg",
+        "license": "CC0"
+      },
+      {
+        "credit": "SolarMainframe",
+        "file": "Mechanical_Keyboard.jpg",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "credit": "© Vyacheslav Argenberg",
+        "file": "Brown_and_beige,_Computer_desk,_Rostov-on-Don,_Russia.jpg",
+        "license": "CC BY 4.0"
+      }
+    ]
+  },
+  "note": "このファイルはサーバー側cronが差し替える想定。topics=現在の号、pool=過去号プール（無限スクロール/未読ローテーション用）、defaultImages=ジャンル別デフォルト画像（イメージ画像）。画像URLはWikimedia CommonsのSpecial:FilePath経由（width指定でサムネイル化）。"
+}
