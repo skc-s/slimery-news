@@ -265,11 +265,11 @@ ${SCOPES[genreKey]}
 - 事実は候補の見出し・抜粋の範囲内だけ。書かれていない数字・日付・価格を作らない。
 
 
-- imageQuery は、その話題の被写体を表す英語2〜4語（例: "foldable smartphone", "anime convention cosplay"）。作品名・製品名そのものではなく、写真で撮れる被写体にする。合う被写体が思いつかなければ null。
+- imageQuery は、その話題の主題そのものを表す英語2〜5語（作品名・製品名・人物名・イベント名など。例: "Madoka Magica", "Golden Kamuy", "iPhone 17"）。主題と関係ない一般的な被写体（例: "anime girl"）は禁止。主題の画像がCommonsになさそうでも、主題の名前をそのまま書く（見つからなければこちらでデフォルト画像にする）。合う主題が思いつかなければ null。
 
 
 JSONだけを出力する（説明文・コードフェンス禁止）。
-{"topics":[{"candidateIndex":0,"headline":"見出し","summary":"本文","tag":"発売","priority":78,"rumor":false,"imageQuery":"foldable smartphone"}]}
+{"topics":[{"candidateIndex":0,"headline":"見出し","summary":"本文","tag":"発売","priority":78,"rumor":false,"imageQuery":"iPhone 17"}]}
 tag は短い分類（発売／発表／アップデート／イベント／セール／噂 など）。candidateIndex は候補番号。出典URL・媒体名は出力しない（こちらで候補の値をそのまま使う）。
 
 
@@ -479,6 +479,18 @@ if (EXCLUDED_TITLE_PHRASES.some((p) => t.includes(p))) return true;
 return EXCLUDED_TITLE_WORDS.some((w) => new RegExp(`\\b${w}\\b`).test(t));
 }
 
+/* 画像タイトルが検索クエリの主題と関係あるかの関門。関係ない画像（別キャラ・別作品）
+   を記事の画像にしないためのもの。クエリから意味のある単語を抜き、タイトルに1つでも
+   含まれれば採用する。単語が抜けない短いクエリは、従来どおり最初の候補を採用する。
+   "anime" / "manga" は除外する（"Anime Girl" のような無関係な絵が通ってしまうため）。 */
+const IMAGE_TITLE_STOPWORDS = new Set(["the", "and", "for", "with", "from", "movie", "film", "poster", "image", "photo", "anime", "manga"]);
+export function matchesImageTitle(title, query) {
+  const t = String(title || "").toLowerCase();
+  const words = String(query || "").toLowerCase().replace(/[^a-z0-9\s]/g, " ").split(/\s+/).filter((w) => w.length >= 3 && !IMAGE_TITLE_STOPWORDS.has(w));
+  if (!words.length) return true;
+  return words.some((w) => t.includes(w));
+}
+
 export async function findCommonsImage(query, { fetchImpl = fetch, sleepImpl = sleep, maxRetries = 3, log = console.log} = {}) {
 if (!query) return null;
 const params = new URLSearchParams({
@@ -505,6 +517,7 @@ const url = `https://commons.wikimedia.org/w/api.php?${params}`;
               if (!info ||!/^image\/(jpeg|png)$/.test(info.mime || "")) continue;
               const title = String(page.title || "").replace(/^File:/, "");
               if (isExcludedImageTitle(title)) continue;
+              if (!matchesImageTitle(title, query)) continue; // 主題と関係ない画像は採用しない
               const meta = info.extmetadata || {};
               const license = stripTags(meta.LicenseShortName?.value || "");
               if (!isAllowedLicense(license)) continue;
