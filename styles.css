@@ -19,6 +19,7 @@ body[data-bg="gradient"] #topbar{background:linear-gradient(180deg,#eafff3,#e9f7
 #genreTabs button{flex:none;border:1px solid var(--border);background:transparent;color:var(--muted);border-radius:999px;padding:5px 11px;font-size:12.5px;cursor:pointer}
 #genreTabs button.active{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:700}
 #scroller{flex:1;overflow-y:auto;padding-top:104px;overscroll-behavior-y:contain}
+#sentinel{min-height:8px} /* 無限スクロールの番兵。高さ0だと一番下の記事の後ろにぴったり付いて画面内に入らず、IntersectionObserverが発火しないため */
 #pullHint{text-align:center;font-size:11px;color:var(--muted);height:0;overflow:hidden;transition:height .15s}
 .card{display:flex;gap:10px;padding:12px 14px;border-bottom:1px solid var(--border)}
 .leftCol{display:flex;flex-direction:column;align-items:center;width:46px;flex:none}
