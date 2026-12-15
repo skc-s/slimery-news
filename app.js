@@ -185,6 +185,29 @@ function renderFeed(reset=true){
   $("#feed").innerHTML=slice.length?html:'<div class="empty">このジャンルの話題はまだないよ</div>';
   $("#siteFooter").hidden=shown<list.length;
   bindCards($("#feed"));
+  prefetchNextBatch();
+}
+/* 先読み: 次の1バッチ分(6件)の画像だけを、描画が落ち着いてから読み込む。
+   new Image() で読ませるだけで、SWの画像キャッシュ(slimery-img-v1)に残るので、
+   スクロールで次のバッチが出るときはキャッシュからすぐ表示される。
+   最初の画面の読み込みを邪魔しないよう、アイドル時(なければ1秒後)に実行する。
+   データ節約モード(省データ/低速回線)では先読みしない。 */
+const prefetched=new Set();
+function prefetchNextBatch(){
+  const conn=navigator.connection;
+  if(conn&&(conn.saveData||/^(slow-2g|2g)$/.test(conn.effectiveType||""))) return;
+  const list=visibleTopics();
+  if(shown>=list.length) return; // 次のバッチがない
+  const run=()=>{
+    list.slice(shown,shown+BATCH).forEach(t=>{
+      const img=imageFor(t);
+      if(!img||!img.url||prefetched.has(img.url)) return;
+      prefetched.add(img.url);
+      const im=new Image(); im.decoding="async"; im.src=img.url;
+    });
+  };
+  if("requestIdleCallback" in window) requestIdleCallback(run,{timeout:2000});
+  else setTimeout(run,1000);
 }
 function bindCards(root){
   root.querySelectorAll(".card").forEach(card=>{
