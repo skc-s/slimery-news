@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>スライムリー｜SNS風情報まとめ</title>
+<meta name="description" content="SNSのタイムラインみたいに読める、自動更新の情報まとめ。スマホ・パソコン・ガジェット・ゲーム・アニメ・漫画。">
+<meta name="theme-color" content="#7fd8b8">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="スライムリー">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-bg="white" data-font="small">
+<div id="app">
+  <header id="topbar">
+    <div class="titlebar">
+      <button id="userIcon" aria-label="アイコン設定"></button>
+      <div class="titles"><h1>スライムリー</h1><p>SNS風情報まとめ</p></div>
+    </div>
+    <nav id="genreTabs" aria-label="ジャンル"></nav>
+  </header>
+
+  <main id="scroller">
+    <div id="pullHint">引っ張って未読を入れ替え</div>
+    <section id="feed" aria-live="polite"></section>
+    <div id="sentinel"></div>
+    <footer id="siteFooter" hidden>
+      <nav>
+        <a href="#notes" data-info="notes">注意書き</a>
+        <a href="#license" data-info="license">画像ライセンス</a>
+        <a href="#source" data-info="source">出典について</a>
+        <a href="#howto" data-info="howto">使い方・更新について</a>
+      </nav>
+      <p>スライムリー</p>
+    </footer>
+  </main>
+
+  <section id="searchView" class="overlay" hidden>
+    <div class="overlayHead"><h2>検索</h2><button class="closeBtn" data-close>閉じる</button></div>
+    <input id="searchInput" type="search" placeholder="収集済みの話題から検索" autocomplete="off">
+    <div id="searchResults"></div>
+  </section>
+
+  <section id="savedView" class="overlay" hidden>
+    <div class="overlayHead"><h2>保存</h2><button class="closeBtn" data-close>閉じる</button></div>
+    <div id="savedList"></div>
+  </section>
+
+  <section id="settingsView" class="overlay" hidden>
+    <div class="overlayHead"><h2>設定</h2><button class="closeBtn" data-close>閉じる</button></div>
+    <div class="settingBlock"><h3>アイコン</h3>
+      <div id="palette"></div>
+      <label class="rowBtn">好きな色 <input type="color" id="colorPicker" value="#b8ecd2"></label>
+      <label class="rowBtn">写真を使う <input type="file" id="photoInput" accept="image/*"></label>
+      <button class="rowBtn" id="revertSlime">スライムに戻す</button>
+      <p class="note">公開時は、他人の写真・キャラクター画像など権利のない画像を使わないでください。</p>
+    </div>
+    <div class="settingBlock"><h3>文字の大きさ</h3><div class="seg" id="fontSeg"></div></div>
+    <div class="settingBlock"><h3>背景</h3><div class="seg" id="bgSeg"></div></div>
+    <div class="settingBlock"><h3>表示するジャンル</h3><div id="genreChecks"></div>
+      <p class="note">非表示のジャンルは、自動収集でもスキップする想定です（収集コスト節約）。</p></div>
+  </section>
+
+  <section id="infoView" class="overlay" hidden>
+    <div class="overlayHead"><h2 id="infoTitle"></h2><button class="closeBtn" data-close>閉じる</button></div>
+    <div id="infoBody"></div>
+  </section>
+
+  <nav id="bottomTabs">
+    <button data-tab="home" class="active">ホーム</button>
+    <button data-tab="search">検索</button>
+    <button data-tab="saved">保存</button>
+    <button data-tab="refresh">更新</button>
+    <button data-tab="settings">設定</button>
+  </nav>
+  <div id="toast" role="status"></div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
