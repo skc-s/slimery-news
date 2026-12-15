@@ -113,6 +113,7 @@ GitHub Actions（cron UTC 22:00 / 10:00 = JST 7:00 / 19:00）
 | アニメ | アニメ！アニメ！ | https://animeanime.jp/rss/index.rdf |
 | アニメ | 声優グランプリ | https://seigura.com/feed |
 | アニメ | 電撃ホビーウェブ | https://hobby.dengeki.com/feed |
+| 漫画 | Google ニュース（漫画） | https://news.google.com/rss/search?q=漫画&hl=ja&gl=JP&ceid=JP:ja |
 | 漫画 | マンバ | https://manba.co.jp/feed |
 | 漫画 | 少年ジャンプ＋ | https://shonenjumpplus.com/rss |
 | 漫画 | となりのヤングジャンプ | https://tonarinoyj.jp/rss |
@@ -125,6 +126,7 @@ GitHub Actions（cron UTC 22:00 / 10:00 = JST 7:00 / 19:00）
 | 旅行 | トラベル Watch | https://travel.watch.impress.co.jp/data/rss/1.0/trw/feed.rdf |
 | 旅行 | Google ニュース（旅行） | https://news.google.com/rss/search?q=旅行&hl=ja&gl=JP&ceid=JP:ja |
 | ファッション・美容 | Google ニュース（ファッション） | https://news.google.com/rss/search?q=ファッション&hl=ja&gl=JP&ceid=JP:ja |
+| ファッション・美容 | WWD Japan | https://www.wwdjapan.com/feed |
 | ペット | Google ニュース（ペット） | https://news.google.com/rss/search?q=ペット&hl=ja&gl=JP&ceid=JP:ja |
 | 車 | カー Watch | https://car.watch.impress.co.jp/data/rss/1.0/car/feed.rdf |
 | 車 | くるまのニュース | https://kuruma-news.jp/feed/ |
@@ -132,6 +134,7 @@ GitHub Actions（cron UTC 22:00 / 10:00 = JST 7:00 / 19:00）
 | ホビー・おもちゃ | HOBBY Watch | https://hobby.watch.impress.co.jp/data/rss/1.0/hbw/feed.rdf |
 | ホビー・おもちゃ | Google ニュース（ホビー） | https://news.google.com/rss/search?q=ホビー&hl=ja&gl=JP&ceid=JP:ja |
 | 生活・暮らし | Google ニュース（生活） | https://news.google.com/rss/search?q=生活&hl=ja&gl=JP&ceid=JP:ja |
+| 生活・暮らし | Google ニュース（暮らし） | https://news.google.com/rss/search?q=暮らし&hl=ja&gl=JP&ceid=JP:ja |
 
 注意: ファミ通・電撃オンライン・アニメイトタイムズ・コミックナタリー等は、
 確認時点で使えるRSSがありませんでした（404 / 人間確認ページ）。RSSの制約として、

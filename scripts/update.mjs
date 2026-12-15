@@ -105,6 +105,7 @@ export const FEEDS = {
     { name: "電撃ホビーウェブ", url: "https://hobby.dengeki.com/feed"},
   ],
   manga: [
+    { name: "Google ニュース（漫画）", url: "https://news.google.com/rss/search?q=%E6%BC%AB%E7%94%BB&hl=ja&gl=JP&ceid=JP:ja"},
     { name: "マンバ", url: "https://manba.co.jp/feed"},
     { name: "少年ジャンプ＋", url: "https://shonenjumpplus.com/rss"},
     { name: "となりのヤングジャンプ", url: "https://tonarinoyj.jp/rss"},
@@ -131,6 +132,7 @@ export const FEEDS = {
   ],
   fashion: [
     { name: "Google ニュース（ファッション）", url: "https://news.google.com/rss/search?q=%E3%83%95%E3%82%A1%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3&hl=ja&gl=JP&ceid=JP:ja"},
+    { name: "WWD Japan", url: "https://www.wwdjapan.com/feed"},
   ],
   pet: [
     { name: "Google ニュース（ペット）", url: "https://news.google.com/rss/search?q=%E3%83%9A%E3%83%83%E3%83%88&hl=ja&gl=JP&ceid=JP:ja"},
@@ -146,6 +148,7 @@ export const FEEDS = {
   ],
   life: [
     { name: "Google ニュース（生活）", url: "https://news.google.com/rss/search?q=%E7%94%9F%E6%B4%BB&hl=ja&gl=JP&ceid=JP:ja"},
+    { name: "Google ニュース（暮らし）", url: "https://news.google.com/rss/search?q=%E6%9A%AE%E3%82%89%E3%81%97&hl=ja&gl=JP&ceid=JP:ja"},
   ],
 };
 
