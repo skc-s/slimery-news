@@ -30,6 +30,379 @@
     {
       "category": "mobile",
       "editionDate": "2026-12-15",
+      "headline": "iOS 27.3配信開始、Siri AIで写真やメールを最大1000件一括操作可能に",
+      "summary": "Appleは12月15日、iPhone向け最新OS「iOS 27.3」の配信を開始しました。Siri AIの強化により、1回の依頼で最大1000件の写真やメールを一括操作できるようになったほか、計137件の脆弱性も修正されています。\n\n🎉",
+      "tag": "アップデート",
+      "priority": 90,
+      "hot": true,
+      "publishedAt": "2026-12-15",
+      "sourceName": "ITmedia Mobile",
+      "sourceUrl": "https://www.itmedia.co.jp/mobile/articles/2612/15/news055.html",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Smartphone%20share%202011.png?width=640",
+        "credit": "-- Eraserhead1 < talk > 12:49, 3 March 2010 (UTC) Graph created by myself. Original uploader was Eraserhead1 at en.wikip",
+        "license": "CC BY-SA 3.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Smartphone%20share%202011.png",
+        "generic": true,
+        "sourceName": "Wikimedia Commons"
+      },
+      "id": 31
+    },
+    {
+      "category": "mobile",
+      "editionDate": "2026-12-15",
+      "headline": "7500mAhバッテリー搭載のエントリーモデル「REDMI 17」、Amazonで22％オフ",
+      "summary": "Xiaomiのスマートフォン「REDMI 17（128GB）」がAmazonにて22％オフの2万7218円で販売されています。7500mAhの大容量バッテリーと45Wの急速充電に対応し、1000回充電後もバッテリー容量を80％以上維持できるのが魅力です。\n\n✨",
+      "tag": "セール",
+      "priority": 82,
+      "hot": true,
+      "publishedAt": "2026-12-15",
+      "sourceName": "ITmedia Mobile",
+      "sourceUrl": "https://www.itmedia.co.jp/mobile/articles/2612/15/news039.html",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Samsung%20Galaxy%20A02s%20Boot%20Screen.jpg?width=640",
+        "credit": "Dancingpolishcow",
+        "license": "CC BY-SA 4.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Samsung%20Galaxy%20A02s%20Boot%20Screen.jpg",
+        "generic": true,
+        "sourceName": "Wikimedia Commons"
+      },
+      "id": 32
+    },
+    {
+      "category": "mobile",
+      "editionDate": "2026-12-15",
+      "headline": "約15％薄くなった血圧計スマートウォッチ「HUAWEI WATCH D3」、Makuakeで先行販売",
+      "summary": "ファーウェイ・ジャパンは、医療機器認証を取得した血圧測定機能付きスマートウォッチ「HUAWEI WATCH D3 ウェアラブル血圧計」を発表しました。クラウドファンディング「Makuake」にて先行販売中で、価格は7万6780円です。",
+      "tag": "発表",
+      "priority": 78,
+      "hot": false,
+      "publishedAt": "2026-12-15",
+      "sourceName": "ケータイ Watch",
+      "sourceUrl": "https://k-tai.watch.impress.co.jp/docs/news/2162637.html",
+      "image": null,
+      "id": 33
+    },
+    {
+      "category": "mobile",
+      "editionDate": "2026-12-15",
+      "headline": "povo2.0「海外ローミングキャンペーン」開始、データトッピング購入でもう1つプレゼント",
+      "summary": "KDDIなどは12月15日から1月13日まで、povo2.0で海外データトッピングを購入すると同じトッピングがもう1つもらえる「海外ローミングキャンペーン」を実施しています。お出かけの予定があるならチェックしておきたいですね。\n\n✈️",
+      "tag": "キャンペーン",
+      "priority": 75,
+      "hot": false,
+      "publishedAt": "2026-12-15",
+      "sourceName": "AppBank",
+      "sourceUrl": "https://www.appbank.net/2026/12/15/iphone-news/3202844.php",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Smartphone%20Apps%20Banner%20for%20WikiVoyage.jpg?width=640",
+        "credit": "Zcarstvnz Note the uploaders/authors listed above.",
+        "license": "CC BY-SA 4.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Smartphone%20Apps%20Banner%20for%20WikiVoyage.jpg",
+        "generic": true,
+        "sourceName": "Wikimedia Commons"
+      },
+      "id": 34
+    },
+    {
+      "category": "mobile",
+      "editionDate": "2026-12-15",
+      "headline": "手帳アプリ『Lifebear』が大型アップデート、最大5冊の手帳を使い分け可能に",
+      "summary": "ライフベアは12月15日、iOS・Android向け手帳アプリ『Lifebear』のバージョン5.0を公開しました。「メイン」を含む最大5冊の手帳を仕事用やプライベート用に使い分けられるようになり、より便利になりました。",
+      "tag": "アップデート",
+      "priority": 68,
+      "hot": false,
+      "publishedAt": "2026-12-15",
+      "sourceName": "AppBank",
+      "sourceUrl": "https://www.appbank.net/2026/12/15/iphone-news/3202838.php",
+      "image": null,
+      "id": 35
+    },
+    {
+      "category": "pc",
+      "editionDate": "2026-12-15",
+      "headline": "OpenAI、言葉でMacを操る「Skydive」発表",
+      "summary": "米OpenAIが12月14日に発表した「Skydive」は、話しかけたり文字を入力したりするだけでAIがパソコン操作を代行してくれる新しいインターフェイスで、まずはmacOS向け「ChatGPT」デスクトップアプリのPro/Business Premium向けに提供されます。従来の操作より10倍以上高速とのこと、これは作業がかなりラクになりますね。💡",
+      "tag": "発表",
+      "priority": 90,
+      "hot": true,
+      "publishedAt": "2026-12-15",
+      "sourceName": "窓の杜",
+      "sourceUrl": "https://forest.watch.impress.co.jp/docs/news/2164780.html",
+      "image": null,
+      "id": 36
+    },
+    {
+      "category": "pc",
+      "editionDate": "2026-12-15",
+      "headline": "Google、「Gemini エージェント」を無償提供開始",
+      "summary": "米Googleが12月14日に発表した「Gemini エージェント」は、Webやモバイル、Windows/macOSのデスクトップ向け「Gemini」アプリで米国などにて無償提供が始まりました。「Muse」や「dots」に対抗する機能として、AIが自律的に動く仕組みがぐっと身近になりますね。✨",
+      "tag": "発表",
+      "priority": 85,
+      "hot": true,
+      "publishedAt": "2026-12-15",
+      "sourceName": "窓の杜",
+      "sourceUrl": "https://forest.watch.impress.co.jp/docs/news/2164765.html",
+      "image": null,
+      "id": 37
+    },
+    {
+      "category": "pc",
+      "editionDate": "2026-12-15",
+      "headline": "PC操作も得意なAI「DeepSeek-V4.1-Flash-1214」が無償公開",
+      "summary": "DeepSeekが12月14日に発表したLLM「DeepSeek-V4.1-Flash-1214」は、画面を読み取ってバックグラウンドでPCを操作できるモデルです。重みデータが商用・改変OKのMITライセンスでHugging Faceにて無償公開されており、個人開発でも使いやすい選択肢が増えましたね。💻",
+      "tag": "発表",
+      "priority": 82,
+      "hot": true,
+      "publishedAt": "2026-12-15",
+      "sourceName": "PC Watch",
+      "sourceUrl": "https://pc.watch.impress.co.jp/docs/news/2164768.html",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/X-Shooter%20screen%20(max%20558002s).jpg?width=640",
+        "credit": "ESO/Max Alexander",
+        "license": "CC BY 4.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:X-Shooter%20screen%20(max%20558002s).jpg",
+        "generic": true,
+        "sourceName": "Wikimedia Commons"
+      },
+      "id": 38
+    },
+    {
+      "category": "pc",
+      "editionDate": "2026-12-15",
+      "headline": "Windows 11、Bluetoothヘッドセット不具合の臨時更新を配信",
+      "summary": "12月のセキュリティ更新を適用するとハンズフリープロファイル（HFP）のBluetooth機器が使えなくなる恐れがあった問題に対し、Microsoftは12月14日、解消のための臨時更新プログラムを配信しました。音声通話系のトラブルに直面していた方には地味に大きい変化ですよ。",
+      "tag": "アップデート",
+      "priority": 80,
+      "hot": true,
+      "publishedAt": "2026-12-14",
+      "sourceName": "ITmedia PC USER",
+      "sourceUrl": "https://www.itmedia.co.jp/pcuser/articles/2612/14/news062.html",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Windows%2010-11%20update%20screen%20notice.png?width=640",
+        "credit": "Software: Microsoft Screenshot: User:Wikipedian5122024",
+        "license": "Public domain",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Windows%2010-11%20update%20screen%20notice.png",
+        "generic": true,
+        "sourceName": "Wikimedia Commons"
+      },
+      "id": 39
+    },
+    {
+      "category": "gadget",
+      "editionDate": "2026-12-15",
+      "headline": "これ便利そう！Ankerからいびきが聞こえにくくなる睡眠イヤホンが出るよ",
+      "summary": "アンカー・ジャパンは、睡眠特化型の完全ワイヤレスイヤホン「Anker Sleep Earbuds 4」を12月15日に発売するよ。価格は34,990円。\n\n装着感がさらに良くなっていて、毎日の睡眠をもっと快適にしてくれそう。",
+      "tag": "発売",
+      "priority": 68,
+      "hot": false,
+      "publishedAt": "2026-12-14",
+      "sourceName": "家電 Watch",
+      "sourceUrl": "https://kaden.watch.impress.co.jp/docs/news/2163976.html",
+      "image": null,
+      "id": 40
+    },
+    {
+      "category": "gadget",
+      "editionDate": "2026-12-15",
+      "headline": "これ便利そう！Ankerの安全性高めな小型バッテリーと充電器",
+      "summary": "アンカー・ジャパンは、安全性を高めた5,000mAhのモバイルバッテリー「Anker Nano Power Bank (MagGo, Air)」を12月8日に発売したよ。価格は9,990円。\n\n6ポートの充電器も一緒に出ていて、お出かけの持ち歩きがすごくラクになりそう。🔌",
+      "tag": "発売",
+      "priority": 65,
+      "hot": false,
+      "publishedAt": "2026-12-15",
+      "sourceName": "家電 Watch",
+      "sourceUrl": "https://kaden.watch.impress.co.jp/docs/news/2164633.html",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Portable%20power%20bank.jpg?width=640",
+        "credit": "Santeri Viinamäki",
+        "license": "CC BY-SA 4.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Portable%20power%20bank.jpg",
+        "generic": true,
+        "sourceName": "Wikimedia Commons"
+      },
+      "id": 41
+    },
+    {
+      "category": "gadget",
+      "editionDate": "2026-12-15",
+      "headline": "生活が変わりそう！大型センサーでキレイに撮れる4Kウェブカメラ",
+      "summary": "Kandao Focusは、1/1.5インチの大型CMOSセンサーとF1.6の明るいレンズを積んだ4Kウェブカメラだよ。電動2軸ジンバルによるAIトラッキングや縦長4K撮影に対応しているみたい。\n\n暗い部屋でもノイズを抑えてキレイに映してくれるから、オンラインの印象がグッと変わりそう。",
+      "tag": "発表",
+      "priority": 60,
+      "hot": false,
+      "publishedAt": "2026-12-15",
+      "sourceName": "ギズモード・ジャパン",
+      "sourceUrl": "https://www.gizmodo.jp/article/kandao-focus_webcam/",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/ISS-43%20RED%20Epic%20Dragon%204K%20Camera%20in%20the%20Quest%20airlock.jpg?width=640",
+        "credit": "NASA",
+        "license": "Public domain",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:ISS-43%20RED%20Epic%20Dragon%204K%20Camera%20in%20the%20Quest%20airlock.jpg",
+        "generic": true,
+        "sourceName": "Wikimedia Commons"
+      },
+      "id": 42
+    },
+    {
+      "category": "game",
+      "editionDate": "2026-12-15",
+      "headline": "グランド・セフト・オートVIが大賞、新作発表は64件",
+      "hot": true,
+      "id": 23,
+      "image": null,
+      "priority": 86,
+      "publishedAt": null,
+      "sourceName": "note.com",
+      "sourceUrl": "https://note.com/game_hakken_lab/n/n65e555aa89a4",
+      "summary": "『グランド・セフト・オートVI』がGame of the Yearを取って、合わせて8部門で賞を受けたよ！日本時間12月11日に開かれたThe Game Awards 2026での話だね。会場では新作の発表や新しい映像が次々に出て、全部で64件もあったみたい。64件は見落としそうだから、気になる15本の名前が元記事にまとまってるのは助かるね。",
+      "tag": "発表"
+    },
+    {
+      "category": "game",
+      "editionDate": "2026-12-15",
+      "headline": "今週発売の新作ゲーム、白銀の城は12月14日予定",
+      "hot": false,
+      "id": 24,
+      "image": null,
+      "priority": 63,
+      "publishedAt": null,
+      "sourceName": "news.infoseek.co.jp",
+      "sourceUrl": "https://news.infoseek.co.jp/article/inside_192607/",
+      "summary": "『白銀の城』は12月14日予定、今週の新作リストがにぎやかだね！日本と北米で今週出る新作のまとめには、『コマンドス オリジンズ デラックスエディション』『桃源暗鬼 Crimson Inferno』『THE FIRST ZOMBIE』も入ってるよ。『Yooka-Laylee and the Impossible Lair: Definitive Edition』まであるから、名前を見るだけでも今週の顔ぶれが分かるね。それぞれの発売日は元記事の一覧で確かめられるよ。",
+      "tag": "発売"
+    },
+    {
+      "category": "anime",
+      "editionDate": "2026-12-15",
+      "headline": "「春の嵐とモンスター」2027年TVアニメ化決定",
+      "summary": "これは見なきゃ……！大人気漫画『春の嵐とモンスター』が2027年にTVアニメ化されることが決定したよ。気になるメインキャストは、上田麗奈さんと内山昂輝さんに決定。とんでもない猛獣な激メロ男子がどんな風に動くのか、今から放送が待ちきれないよ🌸",
+      "tag": "発表",
+      "priority": 88,
+      "hot": true,
+      "publishedAt": "2026-12-15",
+      "sourceName": "アニメ！アニメ！",
+      "sourceUrl": "https://animeanime.jp/article/2026/12/15/105643.html",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anime%20women%20in%20cup%20sticker.png?width=640",
+        "credit": "Leonardo AI",
+        "license": "Public domain",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Anime%20women%20in%20cup%20sticker.png",
+        "generic": true,
+        "sourceName": "Wikimedia Commons"
+      },
+      "id": 43
+    },
+    {
+      "category": "anime",
+      "editionDate": "2026-12-15",
+      "headline": "「ガンダムSEED FREEDOM ZERO」IMAX同時上映決定",
+      "summary": "最高すぎるお知らせ……！「ガンダムSEED FREEDOM ZERO」のIMAX同時上映が決定したよ。さらに、入場者プレゼントとして限定A3ポスターの配布もあるから絶対に見逃せない。あの大迫力の映像を最上の環境で味わえるのが本当に楽しみだな✨",
+      "tag": "発表",
+      "priority": 86,
+      "hot": true,
+      "publishedAt": "2026-12-14",
+      "sourceName": "アニメ！アニメ！",
+      "sourceUrl": "https://animeanime.jp/article/2026/12/14/105637.html",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/3D%20Printed%20Mecha%20Chibis.jpg?width=640",
+        "credit": "Kevin Blackburn",
+        "license": "CC BY-SA 4.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:3D%20Printed%20Mecha%20Chibis.jpg",
+        "generic": true,
+        "sourceName": "Wikimedia Commons"
+      },
+      "id": 44
+    },
+    {
+      "category": "anime",
+      "editionDate": "2026-12-15",
+      "headline": "「まどマギ」暁美ほむらが手頃な価格で登場",
+      "summary": "待ってた……！「まどマギ〈ワルプルギスの廻天〉」から、暁美ほむらがフィギュアシリーズ「POP UP PARADE SP」で立体化されるよ。こだわりがつまった造形なのに、お求めやすい価格なのが本当に嬉しいポイント。お部屋に迎えるのが今から楽しみだな✨",
+      "tag": "発表",
+      "priority": 85,
+      "hot": true,
+      "publishedAt": "2026-12-15",
+      "sourceName": "アニメ！アニメ！",
+      "sourceUrl": "https://animeanime.jp/article/2026/12/15/105644.html",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anime%20Girl%20upright%20version.jpg?width=640",
+        "credit": "„ Niabot , with the reason in mind, that prudery shall not take over the world.“",
+        "license": "CC BY-SA 3.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Anime%20Girl%20upright%20version.jpg",
+        "generic": true,
+        "sourceName": "Wikimedia Commons"
+      },
+      "id": 45
+    },
+    {
+      "category": "anime",
+      "editionDate": "2026-12-15",
+      "headline": "「ゴールデンカムイ」グッズ付きムビチケが史上最多の売上に",
+      "summary": "すごすぎる……！劇場先行版「ゴールデンカムイ 暴走列車編」のグッズ付きムビチケが、なんと史上最多の売上を記録したよ。ペンラも爆売れ中で、アニメ完結へ向けた盛り上がりが最高潮に達しているのが伝わってきて胸が熱くなるね🔥",
+      "tag": "発売",
+      "priority": 82,
+      "hot": true,
+      "publishedAt": "2026-12-15",
+      "sourceName": "アニメ！アニメ！",
+      "sourceUrl": "https://animeanime.jp/article/2026/12/15/105641.html",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/SAO%20Movie%20signature%20poster%2020180303%20plaque.jpg?width=640",
+        "credit": "Solomon203",
+        "license": "CC BY-SA 4.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:SAO%20Movie%20signature%20poster%2020180303%20plaque.jpg",
+        "generic": true,
+        "sourceName": "Wikimedia Commons"
+      },
+      "id": 46
+    },
+    {
+      "category": "manga",
+      "editionDate": "2026-12-15",
+      "headline": "今週は「ジョジョ」10巻など新刊が約400作品出るよ",
+      "hot": false,
+      "id": 26,
+      "image": null,
+      "priority": 71,
+      "publishedAt": null,
+      "sourceName": "mantan-web.jp",
+      "sourceUrl": "https://mantan-web.jp/article/20261211dog00m200042000a.html",
+      "summary": "12月14日から19日に出る主な漫画、約400作品もあるみたい……。荒木飛呂彦さんのThe JOJOLands 10巻、「ジョジョ」第9部も入っていて目を引くね。テレビアニメ化で話題の「ブラックナイトパレード」や、高橋留美子さんの「MAO」もあるよ。約400作品から選ぶ週は、積ん読が増えそうで少しこわい……。",
+      "tag": "発売"
+    },
+    {
+      "category": "manga",
+      "editionDate": "2026-12-15",
+      "headline": "「エクソシストのキヨシくん」がテレビアニメになるよ",
+      "hot": false,
+      "id": 25,
+      "image": null,
+      "priority": 64,
+      "publishedAt": null,
+      "sourceName": "nicomanga.com",
+      "sourceUrl": "https://nicomanga.com/news/920088254883395",
+      "summary": "戦いと笑いが合わさった「エクソシストのキヨシくん」が、テレビアニメになるみたい……。知らせは12月14日にTOHO animationから出たよ。もとはShouichi Usuiさんの漫画で、少し前からSNSで数えるような知らせも出ていたね。戦いの迫力と笑いの間合いが、動く絵でどうなるか見たいなあ。",
+      "tag": "発表"
+    },
+    {
+      "category": "manga",
+      "editionDate": "2026-12-15",
+      "headline": "小説「Yaebuki Kikan」が漫画に、12月25日から",
+      "hot": false,
+      "id": 27,
+      "image": null,
+      "priority": 52,
+      "publishedAt": "2026-12-13",
+      "sourceName": "www.animenewsnetwork.com",
+      "sourceUrl": "https://www.animenewsnetwork.com/news/2026-12-13/asato-asato-yaebuki-kikan-novels-get-manga-adaptation/.244739",
+      "summary": "12月25日から、小説「Yaebuki Kikan」が漫画で始まるよ……。Asato Asatoさんの作品で、その日に出る「Comp Ace」2027年2月号から読めるみたい。知らせは11月26日にKadokawaなどから出ていたよ。もとの話の空気感が絵でどう広がるのか、静かに読みたいなあ。",
+      "tag": "発表"
+    }
+  ],
+  "pool": [
+    {
+      "category": "mobile",
+      "editionDate": "2026-12-15",
       "headline": "36万円の折りたたみiPhone Duo、1カ月使った感想",
       "hot": false,
       "id": 20,
@@ -77,34 +450,6 @@
       "tag": "発売"
     },
     {
-      "category": "game",
-      "editionDate": "2026-12-15",
-      "headline": "グランド・セフト・オートVIが大賞、新作発表は64件",
-      "hot": true,
-      "id": 23,
-      "image": null,
-      "priority": 86,
-      "publishedAt": null,
-      "sourceName": "note.com",
-      "sourceUrl": "https://note.com/game_hakken_lab/n/n65e555aa89a4",
-      "summary": "『グランド・セフト・オートVI』がGame of the Yearを取って、合わせて8部門で賞を受けたよ！日本時間12月11日に開かれたThe Game Awards 2026での話だね。会場では新作の発表や新しい映像が次々に出て、全部で64件もあったみたい。64件は見落としそうだから、気になる15本の名前が元記事にまとまってるのは助かるね。",
-      "tag": "発表"
-    },
-    {
-      "category": "game",
-      "editionDate": "2026-12-15",
-      "headline": "今週発売の新作ゲーム、白銀の城は12月14日予定",
-      "hot": false,
-      "id": 24,
-      "image": null,
-      "priority": 63,
-      "publishedAt": null,
-      "sourceName": "news.infoseek.co.jp",
-      "sourceUrl": "https://news.infoseek.co.jp/article/inside_192607/",
-      "summary": "『白銀の城』は12月14日予定、今週の新作リストがにぎやかだね！日本と北米で今週出る新作のまとめには、『コマンドス オリジンズ デラックスエディション』『桃源暗鬼 Crimson Inferno』『THE FIRST ZOMBIE』も入ってるよ。『Yooka-Laylee and the Impossible Lair: Definitive Edition』まであるから、名前を見るだけでも今週の顔ぶれが分かるね。それぞれの発売日は元記事の一覧で確かめられるよ。",
-      "tag": "発売"
-    },
-    {
       "category": "anime",
       "editionDate": "2026-12-15",
       "headline": "「春の嵐とモンスター」が2027年にアニメ化",
@@ -117,72 +462,51 @@
       "sourceUrl": "https://www.animenewsnetwork.com/news/2026-12-14/spring-storm-and-monster-manga-gets-tv-anime/.244777",
       "summary": "みつばちみゆきさんの「春の嵐とモンスター」が2027年にテレビアニメ化、待ってた……！角川が14日に知らせを出して、短い映像や絵も見られるみたいだよ。声優さんや作る人たちの名前も出ているから、好きな場面がどんな声と絵で動くのか想像しちゃうね。",
       "tag": "発表"
-    },
-    {
-      "category": "manga",
-      "editionDate": "2026-12-15",
-      "headline": "今週は「ジョジョ」10巻など新刊が約400作品出るよ",
-      "hot": false,
-      "id": 26,
-      "image": null,
-      "priority": 71,
-      "publishedAt": null,
-      "sourceName": "mantan-web.jp",
-      "sourceUrl": "https://mantan-web.jp/article/20261211dog00m200042000a.html",
-      "summary": "12月14日から19日に出る主な漫画、約400作品もあるみたい……。荒木飛呂彦さんのThe JOJOLands 10巻、「ジョジョ」第9部も入っていて目を引くね。テレビアニメ化で話題の「ブラックナイトパレード」や、高橋留美子さんの「MAO」もあるよ。約400作品から選ぶ週は、積ん読が増えそうで少しこわい……。",
-      "tag": "発売"
-    },
-    {
-      "category": "manga",
-      "editionDate": "2026-12-15",
-      "headline": "「エクソシストのキヨシくん」がテレビアニメになるよ",
-      "hot": false,
-      "id": 25,
-      "image": null,
-      "priority": 64,
-      "publishedAt": null,
-      "sourceName": "nicomanga.com",
-      "sourceUrl": "https://nicomanga.com/news/920088254883395",
-      "summary": "戦いと笑いが合わさった「エクソシストのキヨシくん」が、テレビアニメになるみたい……。知らせは12月14日にTOHO animationから出たよ。もとはShouichi Usuiさんの漫画で、少し前からSNSで数えるような知らせも出ていたね。戦いの迫力と笑いの間合いが、動く絵でどうなるか見たいなあ。",
-      "tag": "発表"
-    },
-    {
-      "category": "manga",
-      "editionDate": "2026-12-15",
-      "headline": "小説「Yaebuki Kikan」が漫画に、12月25日から",
-      "hot": false,
-      "id": 27,
-      "image": null,
-      "priority": 52,
-      "publishedAt": "2026-12-13",
-      "sourceName": "www.animenewsnetwork.com",
-      "sourceUrl": "https://www.animenewsnetwork.com/news/2026-12-13/asato-asato-yaebuki-kikan-novels-get-manga-adaptation/.244739",
-      "summary": "12月25日から、小説「Yaebuki Kikan」が漫画で始まるよ……。Asato Asatoさんの作品で、その日に出る「Comp Ace」2027年2月号から読めるみたい。知らせは11月26日にKadokawaなどから出ていたよ。もとの話の空気感が絵でどう広がるのか、静かに読みたいなあ。",
-      "tag": "発表"
     }
   ],
-  "pool": [],
   "defaultImages": {
-    "anime": [
+    "mobile": [
       {
-        "credit": "Schezar",
-        "file": "View_of_the_Escalators_on_the_1st_Floor_of_the_Hynes_Convention_Center_during_Anime_Boston_2013.jpg",
-        "license": "CC BY 2.0"
-      },
-      {
-        "credit": "Rhododendrites",
-        "file": "Cosplay_at_NYCC_(60431).jpg",
+        "credit": "Ka Kit Pang",
+        "file": "IPhone_models.jpg",
         "license": "CC BY-SA 4.0"
       },
       {
-        "credit": "Basile Morin",
-        "file": "Claw_cranes_with_kawaii_stuffed_mascots_and_a_woman_playing,_Akihabara,_Chiyoda,_Tokyo,_Japan.jpg",
+        "credit": "Google",
+        "file": "Foldable_Smartphones.jpg",
+        "license": "CC BY 3.0"
+      },
+      {
+        "credit": "Dennis Cortés cortes",
+        "file": "Black_smartphone_in_hand_(Unsplash).jpg",
+        "license": "CC0"
+      },
+      {
+        "credit": "KK IN HK",
+        "file": "Tablet_computer.jpg",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "pc": [
+      {
+        "credit": "Benh LIEU SONG",
+        "file": "Laptop_computer.jpeg",
         "license": "CC BY-SA 4.0"
       },
       {
-        "credit": "Jack145945",
-        "file": "Anime_expo_2022_Convention_Opening.jpg",
+        "credit": "Syced",
+        "file": "Student_using_desktop_computer_at_CIJEF_in_2004.jpg",
+        "license": "CC0"
+      },
+      {
+        "credit": "SolarMainframe",
+        "file": "Mechanical_Keyboard.jpg",
         "license": "CC BY-SA 4.0"
+      },
+      {
+        "credit": "© Vyacheslav Argenberg",
+        "file": "Brown_and_beige,_Computer_desk,_Rostov-on-Don,_Russia.jpg",
+        "license": "CC BY 4.0"
       }
     ],
     "gadget": [
@@ -229,6 +553,28 @@
         "license": "Public domain"
       }
     ],
+    "anime": [
+      {
+        "credit": "Schezar",
+        "file": "View_of_the_Escalators_on_the_1st_Floor_of_the_Hynes_Convention_Center_during_Anime_Boston_2013.jpg",
+        "license": "CC BY 2.0"
+      },
+      {
+        "credit": "Rhododendrites",
+        "file": "Cosplay_at_NYCC_(60431).jpg",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "credit": "Basile Morin",
+        "file": "Claw_cranes_with_kawaii_stuffed_mascots_and_a_woman_playing,_Akihabara,_Chiyoda,_Tokyo,_Japan.jpg",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "credit": "Jack145945",
+        "file": "Anime_expo_2022_Convention_Opening.jpg",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
     "manga": [
       {
         "credit": "Hyppolyte de Saint-Rambert",
@@ -249,50 +595,6 @@
         "credit": "RPI2026F1",
         "file": "RPI_Bookstore_05.png",
         "license": "CC BY-SA 4.0"
-      }
-    ],
-    "mobile": [
-      {
-        "credit": "Ka Kit Pang",
-        "file": "IPhone_models.jpg",
-        "license": "CC BY-SA 4.0"
-      },
-      {
-        "credit": "Google",
-        "file": "Foldable_Smartphones.jpg",
-        "license": "CC BY 3.0"
-      },
-      {
-        "credit": "Dennis Cortés cortes",
-        "file": "Black_smartphone_in_hand_(Unsplash).jpg",
-        "license": "CC0"
-      },
-      {
-        "credit": "KK IN HK",
-        "file": "Tablet_computer.jpg",
-        "license": "CC BY-SA 4.0"
-      }
-    ],
-    "pc": [
-      {
-        "credit": "Benh LIEU SONG",
-        "file": "Laptop_computer.jpeg",
-        "license": "CC BY-SA 4.0"
-      },
-      {
-        "credit": "Syced",
-        "file": "Student_using_desktop_computer_at_CIJEF_in_2004.jpg",
-        "license": "CC0"
-      },
-      {
-        "credit": "SolarMainframe",
-        "file": "Mechanical_Keyboard.jpg",
-        "license": "CC BY-SA 4.0"
-      },
-      {
-        "credit": "© Vyacheslav Argenberg",
-        "file": "Brown_and_beige,_Computer_desk,_Rostov-on-Don,_Russia.jpg",
-        "license": "CC BY 4.0"
       }
     ]
   },
