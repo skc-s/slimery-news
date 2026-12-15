@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- スライムリー アイコン原画（オリジナル描画）: まん丸ミントクリーム色スライム＋双葉＋桃色ほっぺ＋小さな足 -->
+  <rect width="512" height="512" rx="112" fill="#eafff3"/>
+  <ellipse cx="196" cy="440" rx="46" ry="24" fill="#b8ecd2"/>
+  <ellipse cx="316" cy="440" rx="46" ry="24" fill="#b8ecd2"/>
+  <path d="M256 92c112 0 184 92 184 204 0 102-72 156-184 156S72 398 72 296c0-112 72-204 184-204z" fill="#b8ecd2"/>
+  <path d="M256 96c0-36 20-56 52-62-5 36-20 56-52 62z" fill="#5cc98a"/>
+  <path d="M256 96c0-36-20-56-52-62 5 36 20 56 52 62z" fill="#7adba4"/>
+  <circle cx="196" cy="292" r="18" fill="#2c3a33"/>
+  <circle cx="316" cy="292" r="18" fill="#2c3a33"/>
+  <path d="M226 344q30 26 60 0" fill="none" stroke="#2c3a33" stroke-width="15" stroke-linecap="round"/>
+  <ellipse cx="140" cy="344" rx="36" ry="22" fill="#ffb59e" opacity="0.85"/>
+  <ellipse cx="372" cy="344" rx="36" ry="22" fill="#ffb59e" opacity="0.85"/>
+</svg>
