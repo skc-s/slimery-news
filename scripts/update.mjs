@@ -17,6 +17,17 @@ export const CATEGORIES = [
   { key: "game", label: "ゲーム"},
   { key: "anime", label: "アニメ"},
   { key: "manga", label: "漫画"},
+  { key: "sports", label: "スポーツ"},
+  { key: "movie", label: "映画"},
+  { key: "music", label: "音楽"},
+  { key: "entertainment", label: "芸能"},
+  { key: "food", label: "料理・グルメ"},
+  { key: "travel", label: "旅行"},
+  { key: "fashion", label: "ファッション・美容"},
+  { key: "pet", label: "ペット"},
+  { key: "car", label: "車"},
+  { key: "hobby", label: "ホビー・おもちゃ"},
+  { key: "life", label: "生活・暮らし"},
 ];
 
 /* ジャンルの振り分け基準（HANDOFF.md） */
@@ -27,6 +38,17 @@ export const SCOPES = {
   game: "ゲーム全般（家庭用・PC・スマホゲーム、ハード、イベント）の話題。",
   anime: "アニメ作品・放送・配信・イベント・声優の話題。ネタバレ禁止。",
   manga: "漫画作品・新刊・連載・漫画家・電子書籍の話題。ネタバレ禁止。",
+  sports: "スポーツ全般（野球・サッカー・相撲・格闘技・オリンピックなど）の話題。選手・試合・記録の話題。",
+  movie: "映画作品・公開・興行・映画祭の話題。",
+  music: "音楽・アーティスト・ライブ・新曲・音楽チャートの話題。",
+  entertainment: "芸能人・テレビ・タレント・お笑いの話題。ゴシップやプライバシーの詮索は選ばない。",
+  food: "料理・レシピ・グルメ・外食・食品の話題。お店の紹介や季節の食べ物の話題。",
+  travel: "旅行・観光地・ホテル・交通の話題。お得なキャンペーンや季節の旅先の話題。",
+  fashion: "ファッション・美容・コスメの話題。新作やトレンドの話題。",
+  pet: "ペット（犬・猫など）の話題。癒やしや飼い方の話題。動物の虐待や悲しい話題は選ばない。",
+  car: "車・バイクの話題。新車・試乗・技術の話題。",
+  hobby: "ホビー・おもちゃ・フィギュア・プラモデル・コレクションの話題。子どもも楽しめる話題。",
+  life: "生活・暮らしの話題。家事・収納・日用品・季節の行事の話題。お金や医療・健康アドバイスの話題は選ばない。",
 };
 
 /* ジャンル別ペルソナ（HANDOFF.md。クレカ・お金は廃止済み） */
@@ -37,6 +59,17 @@ export const PERSONAS = {
   game: "元気でテンション高め、でもうるさくない。感嘆符は控えめ。反応例:「来た！」「これは遊びたい！」",
   anime: "熱量高め、推し語り寄り。ファンが嬉しくなるポイントを拾う。ネタバレ禁止。反応例:「待ってた……！」「これは見なきゃ」",
   manga: "静かに熱い、じっくり読むタイプ。落ち着いた文で空気感を丁寧に。ネタバレ禁止。反応例:「続きが気になる……」「じっくり読みたい」",
+  sports: "元気で応援上手、勝負のドラマに素直に感動する。数字や記録はきちんと伝える。反応例:「すごい！」「これは熱い！」",
+  movie: "映画好き、観た気になるポイントを拾う。ネタバレ禁止。反応例:「これは観たい！」「泣きそう……」",
+  music: "音楽好き、メロディや歌詞の良さを伝える。ライブの熱気が伝わる書き方。反応例:「この曲いいなぁ」「ライブ行きたい！」",
+  entertainment: "明るくミーハー、テレビの話題に素直に反応する。悪口や詮索はしない。反応例:「え、そうなの！？」「面白そう！」",
+  food: "食いしん坊、美味しそうなポイントを伝える。季節や旬に目が行く。反応例:「美味しそう！」「食べたい……」",
+  travel: "旅好き、行きたくなるポイントを拾う。景色や体験が伝わる書き方。反応例:「行ってみたい！」「きれい……」",
+  fashion: "おしゃれ好き、色や形の変化に目が行く。真似したくなるポイントを伝える。反応例:「かわいい！」「真似したいな」",
+  pet: "動物好き、癒やしのポイントを拾う。優しい文で。反応例:「かわいい……」「癒やされる〜」",
+  car: "車好き、デザインや走りの変化を伝える。反応例:「かっこいい！」「乗ってみたい！」",
+  hobby: "わくわくする、集めたくなる気持ちを伝える。子どもも分かる言葉で。反応例:「欲しい！」「作ってみたい！」",
+  life: "しっかり者、暮らしが楽になるポイントを伝える。反応例:「便利そう！」「試してみたいな」",
 };
 
 /* RSSフィード一覧（2026-12-15に実際に取得して生存確認したものだけ。
@@ -76,6 +109,43 @@ export const FEEDS = {
     { name: "少年ジャンプ＋", url: "https://shonenjumpplus.com/rss"},
     { name: "となりのヤングジャンプ", url: "https://tonarinoyj.jp/rss"},
     { name: "コミックDAYS", url: "https://comic-days.com/rss"},
+  ],
+  sports: [
+    { name: "Google ニュース（スポーツ）", url: "https://news.google.com/rss/search?q=%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84&hl=ja&gl=JP&ceid=JP:ja"},
+  ],
+  movie: [
+    { name: "Google ニュース（映画）", url: "https://news.google.com/rss/search?q=%E6%98%A0%E7%94%BB&hl=ja&gl=JP&ceid=JP:ja"},
+  ],
+  music: [
+    { name: "Google ニュース（音楽）", url: "https://news.google.com/rss/search?q=%E9%9F%B3%E6%A5%BD&hl=ja&gl=JP&ceid=JP:ja"},
+  ],
+  entertainment: [
+    { name: "Google ニュース（芸能）", url: "https://news.google.com/rss/search?q=%E8%8A%B8%E8%83%BD&hl=ja&gl=JP&ceid=JP:ja"},
+  ],
+  food: [
+    { name: "Google ニュース（グルメ）", url: "https://news.google.com/rss/search?q=%E3%82%B0%E3%83%AB%E3%83%A1&hl=ja&gl=JP&ceid=JP:ja"},
+  ],
+  travel: [
+    { name: "トラベル Watch", url: "https://travel.watch.impress.co.jp/data/rss/1.0/trw/feed.rdf"},
+    { name: "Google ニュース（旅行）", url: "https://news.google.com/rss/search?q=%E6%97%85%E8%A1%8C&hl=ja&gl=JP&ceid=JP:ja"},
+  ],
+  fashion: [
+    { name: "Google ニュース（ファッション）", url: "https://news.google.com/rss/search?q=%E3%83%95%E3%82%A1%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3&hl=ja&gl=JP&ceid=JP:ja"},
+  ],
+  pet: [
+    { name: "Google ニュース（ペット）", url: "https://news.google.com/rss/search?q=%E3%83%9A%E3%83%83%E3%83%88&hl=ja&gl=JP&ceid=JP:ja"},
+  ],
+  car: [
+    { name: "カー Watch", url: "https://car.watch.impress.co.jp/data/rss/1.0/car/feed.rdf"},
+    { name: "くるまのニュース", url: "https://kuruma-news.jp/feed/"},
+    { name: "ベストカーWeb", url: "https://bestcarweb.jp/rss/"},
+  ],
+  hobby: [
+    { name: "HOBBY Watch", url: "https://hobby.watch.impress.co.jp/data/rss/1.0/hbw/feed.rdf"},
+    { name: "Google ニュース（ホビー）", url: "https://news.google.com/rss/search?q=%E3%83%9B%E3%83%93%E3%83%BC&hl=ja&gl=JP&ceid=JP:ja"},
+  ],
+  life: [
+    { name: "Google ニュース（生活）", url: "https://news.google.com/rss/search?q=%E7%94%9F%E6%B4%BB&hl=ja&gl=JP&ceid=JP:ja"},
   ],
 };
 
@@ -339,7 +409,11 @@ tag: "その他",
 priority: 82 - i * 10,
 rumor: false,
 imageQuery: { mobile: "smartphone", pc: "laptop computer", gadget: "wireless earbuds",
-game: "video game controller", anime: "anime convention", manga: "manga books"}[genreKey] || null,
+game: "video game controller", anime: "anime convention", manga: "manga books",
+sports: "soccer stadium", movie: "movie theater", music: "concert stage",
+entertainment: "television studio", food: "japanese food", travel: "japan travel",
+fashion: "fashion model", pet: "dog", car: "sports car", hobby: "toys",
+life: "home interior"}[genreKey] || null,
 })),
 };
 }
@@ -586,7 +660,7 @@ const url = `https://commons.wikimedia.org/w/api.php?${params}`;
         if (!/^\d{4}-\d{2}-\d{2}$/.test(data.editionDate || "")) errors.push("editionDate が不正");
         const catKeys = (data.categories || []).map((c) => c.key);
         if (JSON.stringify(catKeys)!== JSON.stringify(CATEGORIES.map((c) => c.key))) {
-          errors.push(`categories が6ジャンル固定でない: ${catKeys.join(",")}`);
+          errors.push(`categories が17ジャンル固定でない: ${catKeys.join(",")}`);
         }
         const ids = new Set(), urls = new Set();
         const checkTopic = (t, where) => {

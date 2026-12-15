@@ -209,13 +209,13 @@ const silent = () => {};
       id: 100 + i, category: "pc", editionDate: "2026-12-01", headline: `p${i}`, summary: "s",
       tag: "その他", priority: 50, hot: false, publishedAt: null,
       sourceName: "A", sourceUrl: `https://example.com/pool/${i}`, image: null })),
-    defaultImages: { mobile: [], pc: [], gadget: [], game: [], anime: [], manga: [], money: [{}] },
+    defaultImages: Object.fromEntries([...CATEGORIES.map(({ key }) => [key, []]), ["money", [{}]]]),
   };
   const fresh = { mobile: [{ category: "mobile", editionDate: "2026-12-15", headline: "新",
     summary: "s", tag: "発売", priority: 85, hot: true, publishedAt: "2026-12-15",
     sourceName: "B", sourceUrl: "https://example.com/new", image: null }] };
   const data = assembleData(old, fresh, new Set(["mobile"]), "2026-12-15");
-  assert.equal(data.categories.length, 6);
+  assert.equal(data.categories.length, 17);
   assert.ok(!data.topics.some((t) => t.category === "money"));
   assert.ok(!("money" in data.defaultImages));
   assert.equal(data.pool.length, 80);
@@ -223,7 +223,7 @@ const silent = () => {};
   const newTopic = data.topics.find((t) => t.headline === "新");
   assert.ok(newTopic.id > 184);
   validateData(data);
-  ok("assembleData（6ジャンル・pool上限80・id通し番号）+ validateData");
+  ok("assembleData（17ジャンル・pool上限80・id通し番号）+ validateData");
 }
 
 /* --- 全フロー（モックfetch: RSS→選定→重複除去→画像→書き出し） --- */
@@ -268,7 +268,7 @@ function mockFetchFactory({ failGenres = new Set(), failAll = false } = {}) {
     dataPath, mock: true, fetchImpl: mockFetchFactory(),
     sleepImpl: async () => {}, log: silent,
   });
-  assert.equal(result.succeeded.length, 6);
+  assert.equal(result.succeeded.length, 17);
   assert.ok(result.data.topics.length > 0);
   assert.ok(result.data.topics.every((t) => t.image?.license === "CC0"));
   assert.ok(result.data.pool.length > 0); // 前号がpoolへ
@@ -289,7 +289,7 @@ function mockFetchFactory({ failGenres = new Set(), failAll = false } = {}) {
       return mockSelect(genre, candidates);
     },
   });
-  assert.equal(result.succeeded.length, 5);
+  assert.equal(result.succeeded.length, 16);
   assert.deepEqual(
     result.data.topics.filter((t) => t.category === "anime").map((t) => t.id),
     animeBefore.map((t) => t.id));

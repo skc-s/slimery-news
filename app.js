@@ -5,7 +5,13 @@
 const GENRE_META = {
   mobile:{color:"#a8d8f0",accessory:"star"}, pc:{color:"#cfc4f0",accessory:"glasses"},
   gadget:{color:"#f5d9a0",accessory:"bulb"}, game:{color:"#d3b8f0",accessory:"band"},
-  anime:{color:"#f7c3d4",accessory:"heart"}, manga:{color:"#f2ead8",accessory:"ink"}
+  anime:{color:"#f7c3d4",accessory:"heart"}, manga:{color:"#f2ead8",accessory:"ink"},
+  sports:{color:"#9ed8a8",accessory:"star"}, movie:{color:"#b8a8e8",accessory:"glasses"},
+  music:{color:"#f8b8c8",accessory:"heart"}, entertainment:{color:"#ffd28a",accessory:"bulb"},
+  food:{color:"#ffb59e",accessory:"band"}, travel:{color:"#8ac8e8",accessory:"star"},
+  fashion:{color:"#e8b8d8",accessory:"heart"}, pet:{color:"#c8e8b8",accessory:"bulb"},
+  car:{color:"#b8c8d8",accessory:"band"}, hobby:{color:"#d8c8f0",accessory:"star"},
+  life:{color:"#e8d8b8",accessory:"ink"}
 };
 const FONTS=[["xsmall","極小"],["small","小"],["standard","標準"],["large","大"],["xlarge","特大"]];
 const BGS=[["white","白"],["black","黒"],["gradient","グラデーション"]];
