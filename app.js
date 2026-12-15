@@ -22,7 +22,7 @@ const store={get(k,d){try{const v=localStorage.getItem("slimery:"+k);return v?JS
 let DATA=null, genre="all", shown=0, order=null;
 let saved=store.get("saved",[]);           // 保存した話題オブジェクト配列
 let seen=new Set(store.get("seen",[]));    // 既読 sourceUrl
-let settings=Object.assign({font:"small",bg:"gradient",visible:null,iconColor:"#b8ecd2",photo:null},store.get("settings",{}));
+let settings=Object.assign({font:"small",bg:"white",visible:null,iconColor:"#b8ecd2"},store.get("settings",{}));
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 
@@ -153,13 +153,13 @@ function swipeGenre(dir){const list=genreList();let i=list.indexOf(genre)+dir;
   i=(i+list.length)%list.length;setGenre(list[i]);}
 function applySettings(){
   document.body.dataset.font=settings.font;document.body.dataset.bg=settings.bg;
-  $("#userIcon").innerHTML=settings.photo?`<img src="${settings.photo}" alt="">`:slimeSVG(settings.iconColor);
+  $("#userIcon").innerHTML=slimeSVG(settings.iconColor);
   store.set("settings",settings);
 }
 function renderSettings(){
   $("#palette").innerHTML=PALETTE.map(c=>`<button data-c="${c}" style="background:${c}" aria-label="${c}"></button>`).join("");
   $("#palette").querySelectorAll("button").forEach(b=>b.onclick=()=>{
-    settings.iconColor=b.dataset.c;settings.photo=null;applySettings();});
+    settings.iconColor=b.dataset.c;applySettings();});
   $("#fontSeg").innerHTML=FONTS.map(([k,l])=>`<button data-k="${k}" class="${settings.font===k?"active":""}">${l}</button>`).join("");
   $("#fontSeg").querySelectorAll("button").forEach(b=>b.onclick=()=>{settings.font=b.dataset.k;applySettings();renderSettings();});
   $("#bgSeg").innerHTML=BGS.map(([k,l])=>`<button data-k="${k}" class="${settings.bg===k?"active":""}">${l}</button>`).join("");
@@ -216,14 +216,7 @@ async function init(){
   });
   document.querySelectorAll("[data-close]").forEach(b=>b.onclick=()=>showOverlay(null));
   $("#userIcon").onclick=()=>{showOverlay("settingsView");renderSettings();};
-  $("#colorPicker").oninput=e=>{settings.iconColor=e.target.value;settings.photo=null;applySettings();};
-  $("#revertSlime").onclick=()=>{settings.photo=null;applySettings();};
-  $("#photoInput").onchange=e=>{const f=e.target.files[0];if(!f)return;
-    const img=new Image();img.onload=()=>{const c=document.createElement("canvas");
-      c.width=c.height=320;const x=c.getContext("2d"),s=Math.min(img.width,img.height);
-      x.drawImage(img,(img.width-s)/2,(img.height-s)/2,s,s,0,0,320,320);
-      settings.photo=c.toDataURL("image/jpeg",.85);applySettings();};
-    img.src=URL.createObjectURL(f);};
+  $("#colorPicker").oninput=e=>{settings.iconColor=e.target.value;applySettings();};
   $("#searchInput").addEventListener("input",e=>{
     const q=e.target.value.trim().toLowerCase();
     if(!q){$("#searchResults").innerHTML="";return;}

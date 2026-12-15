@@ -68,6 +68,5 @@ body[data-bg="gradient"] .overlay{background:linear-gradient(180deg,#eafff3,#e3f
 #toast{position:absolute;left:50%;bottom:76px;transform:translateX(-50%);background:rgba(20,40,32,.9);color:#fff;font-size:12.5px;padding:8px 16px;border-radius:999px;opacity:0;pointer-events:none;transition:opacity .2s;z-index:40;white-space:nowrap}
 #toast.show{opacity:1}
 @media (min-width:900px){
-  body{background:#eef4f0}
   #app{max-width:720px;box-shadow:0 0 0 1px var(--border),0 12px 40px rgba(20,40,32,.12)}
 }
