@@ -16,7 +16,15 @@ const GENRE_META = {
 const FONTS=[["xsmall","極小"],["small","小"],["standard","標準"],["large","大"],["xlarge","特大"]];
 const BGS=[["white","白"],["black","黒"],["gradient","グラデーション"]];
 const PALETTE=["#b8ecd2","#a8d8f0","#f7c3d4","#f5d9a0","#cfc4f0","#f2ead8","#ffb59e"];
-const BATCH=6, AD_INTERVAL=6; // 広告スロットは6件ごと（現在は非表示の構造のみ）
+const BATCH=6, AD_INTERVAL=6; // 自社広告は6件ごと（PRカードを1件はさむ）
+/* 自社広告（5つをローテーション）。別タブで開くのでスライムリーから離れない。 */
+const HOUSE_ADS=[
+ {title:"モンスターズゴッド",text:"モンスターを育成・配合して、自分だけの最強モンスターを目指す育成ゲーム。",url:"https://monsters-god.app20261208.workers.dev/",icon:"https://monsters-god.app20261208.workers.dev/icons/icon-192.png"},
+ {title:"ぷにっと全消し！パズるんだ",text:"一手でぜんぶ消す、モンスター集めパズル。",url:"https://pazurunda.app20261208.workers.dev/",icon:"https://pazurunda.app20261208.workers.dev/icons/icon-192.png"},
+ {title:"ショートゲーム ぽよっとスライム",text:"スワイプするだけ。10〜15秒のミニゲーム42個、文字なしで遊べる。",url:"https://skc-s.github.io/Short-Game-Poyotto-Slime/",icon:"https://skc-s.github.io/Short-Game-Poyotto-Slime/assets/icon-192.png"},
+ {title:"Free App Store",text:"無料のゲームと便利アプリをまとめたストア。",url:"https://skc-s.github.io/Free-App-Store/",icon:"https://skc-s.github.io/Free-App-Store/icons/icon-192.png"},
+ {title:"ぐるっと捕獲！ほしのかけらモンスターズ",text:"ぐるっと捕獲して、配合して育てるモンスター育成RPG。",url:"https://hoshimon.app20261208.workers.dev/",icon:"https://hoshimon.app20261208.workers.dev/icon-192.png"},
+];
 const store={get(k,d){try{const v=localStorage.getItem("slimery:"+k);return v?JSON.parse(v):d}catch{return d}},
              set(k,v){try{localStorage.setItem("slimery:"+k,JSON.stringify(v))}catch{}}};
 let DATA=null, genre="all", shown=0, order=null;
@@ -64,6 +72,18 @@ function visibleKeys(){
   const vis=(settings.visible||keys).filter(k=>keys.includes(k));
   return vis.length?vis:keys;
 }
+function houseAdHTML(ad){
+  return `<article class="card houseAd">
+   <div class="leftCol"><a class="houseAdIcon" href="${esc(ad.url)}" target="_blank" rel="noopener"><img src="${esc(ad.icon)}" alt="" loading="lazy"></a>
+     <div class="leftSpacer"></div>
+     <span class="pill adBadge">PR</span></div>
+   <div class="mainCol">
+     <div class="meta"><span class="tag">おすすめ</span></div>
+     <p class="adTitle">${esc(ad.title)}</p>
+     <p class="headline">${esc(ad.text)}</p>
+     <a class="adBtn" href="${esc(ad.url)}" target="_blank" rel="noopener">開く</a>
+   </div></article>`;
+}
 function cardHTML(t){
   const meta=GENRE_META[t.category]||{color:"#b8ecd2"};
   const label=(DATA.categories.find(c=>c.key===t.category)||{}).label||t.category;
@@ -100,12 +120,21 @@ function renderFeed(reset=true){
   if(reset) shown=0;
   const list=visibleTopics();
   const slice=list.slice(0,shown+BATCH); shown=slice.length;
-  $("#feed").innerHTML=slice.length?slice.map(cardHTML).join(""):'<div class="empty">このジャンルの話題はまだないよ</div>';
+  let html="";
+  slice.forEach((t,i)=>{
+    html+=cardHTML(t);
+    if((i+1)%AD_INTERVAL===0){ // 6件ごとに自社広告を1件（最初の画面は話題だけ）
+      const ad=HOUSE_ADS[Math.floor((i+1)/AD_INTERVAL-1)%HOUSE_ADS.length];
+      html+=houseAdHTML(ad);
+    }
+  });
+  $("#feed").innerHTML=slice.length?html:'<div class="empty">このジャンルの話題はまだないよ</div>';
   $("#siteFooter").hidden=shown<list.length;
   bindCards($("#feed"));
 }
 function bindCards(root){
   root.querySelectorAll(".card").forEach(card=>{
+    if(card.classList.contains("houseAd"))return; // 自社広告は話題カードではない
     const url=card.dataset.url;
     const topic=[...DATA.topics,...(DATA.pool||[]),...saved].find(t=>t.sourceUrl===url);
     const body=card.querySelector(".body"), ex=card.querySelector(".expand");

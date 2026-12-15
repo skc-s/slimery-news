@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://slimery-news.app20261208.workers.dev/sitemap.xml
