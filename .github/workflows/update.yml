@@ -21,8 +21,18 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
+      # actions/checkout@v4 は使わない。このリポジトリは SHA-256 形式
+      # （コミットIDが64文字）で、actions/checkout は SHA-256 の
+      # リポジトリを取得できない既知の不具合がある
+      # （actions/checkout#1843）。チェックアウトの段階で
+      # "couldn't find remote ref <64文字のSHA>" で失敗する。
+      # 普通の git clone ならリモートと形式を交渉して取得できるので、
+      # こちらを使う。トークンは環境変数経由で渡し、ログには出ない。
       - name: チェックアウト
-        uses: actions/checkout@v4
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git clone --depth 1 --branch main "https://x-access-token:${GH_TOKEN}@github.com/skc-s/slimery-news.git" .
 
       - name: Node.js セットアップ
         uses: actions/setup-node@v4
