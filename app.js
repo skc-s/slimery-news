@@ -56,12 +56,65 @@ function timeLabel(t){
   return days<=0?"今日":days===1?"昨日":days===2?"2日前":days===3?"3日前":"以前";
 }
 function hash(s){let h=0;for(const c of s)h=(h*31+c.charCodeAt(0))>>>0;return h}
+/* Wikimediaの直接サムネイルURLを作る。Special:FilePath はリダイレクトで遅いため使わない。
+   形式: thumb.wikimedia.org/.../thumb/<md5先頭1文字>/<md5先頭2文字>/<ファイル名>/<幅>px-<ファイル名>
+   幅は500px(標準幅。480pxは500pxに丸められるため、最初から500pxを指定する) */
+function md5hex(str){
+  function rol(v,a){return (v<<a)|(v>>>(32-a));}
+  function add(x,y){var l=(x&0xFFFF)+(y&0xFFFF),m=(x>>16)+(y>>16)+(l>>16);return (m<<16)|(l&0xFFFF);}
+  function f(x,y,z){return (x&y)|((~x)&z);}
+  function g(x,y,z){return (x&z)|(y&(~z));}
+  function h(x,y,z){return x^y^z;}
+  function ii(x,y,z){return y^(x|(~z));}
+  var s=[7,12,17,22,7,12,17,22,7,12,17,22,7,12,17,22,5,9,14,20,5,9,14,20,5,9,14,20,5,9,14,20,4,11,16,23,4,11,16,23,4,11,16,23,4,11,16,23,6,10,15,21,6,10,15,21,6,10,15,21,6,10,15,21];
+  var K=[];for(var n=0;n<64;n++)K[n]=Math.floor(Math.abs(Math.sin(n+1))*0x100000000)>>>0;
+  var bytes=[];for(var j=0;j<str.length;j++){var c=str.charCodeAt(j);
+    if(c<128)bytes.push(c);
+    else if(c<2048){bytes.push(0xC0|(c>>6),0x80|(c&63));}
+    else if(c<55296||c>=57344){bytes.push(0xE0|(c>>12),0x80|((c>>6)&63),0x80|(c&63));}
+    else{j++;var c2=str.charCodeAt(j);var cp=0x10000+(((c&1023)<<10)|(c2&1023));
+      bytes.push(0xF0|(cp>>18),0x80|((cp>>12)&63),0x80|((cp>>6)&63),0x80|(cp&63));}}
+  var bitLen=bytes.length*8;
+  bytes.push(0x80);
+  while(bytes.length%64!==56)bytes.push(0);
+  for(var b=0;b<8;b++)bytes.push((bitLen/Math.pow(2,b*8))&255);
+  var a0=0x67452301,b0=0xefcdab89,c0=0x98badcfe,d0=0x10325476;
+  for(var off=0;off<bytes.length;off+=64){
+    var M=[];for(var w=0;w<16;w++)M[w]=bytes[off+w*4]|(bytes[off+w*4+1]<<8)|(bytes[off+w*4+2]<<16)|(bytes[off+w*4+3]<<24);
+    var A=a0,B=b0,C=c0,D=d0;
+    for(var r=0;r<64;r++){
+      var fn,idx;
+      if(r<16){fn=f;idx=r;}else if(r<32){fn=g;idx=(5*r+1)%16;}else if(r<48){fn=h;idx=(3*r+5)%16;}else{fn=ii;idx=(7*r)%16;}
+      var newB=add(rol(add(A,add(add(fn(B,C,D),M[idx]),K[r])),s[r]),B);
+      A=D;D=C;C=B;B=newB;
+    }
+    a0=add(a0,A);b0=add(b0,B);c0=add(c0,C);d0=add(d0,D);
+  }
+  function hex(v){var o="";for(var k=0;k<4;k++)o+=("0"+((v>>(k*8))&255).toString(16)).slice(-2);return o;}
+  return hex(a0)+hex(b0)+hex(c0)+hex(d0);
+}
+function thumbUrl(file,width){
+  var name=String(file).replace(/ /g,"_");
+  var hh=md5hex(name);
+  var enc=encodeURIComponent(name);
+  return "https://thumb.wikimedia.org/wikipedia/commons/thumb/"+hh[0]+"/"+hh.slice(0,2)+"/"+enc+"/"+width+"px-"+enc;
+}
+function fileFromSpecial(u){
+  var m=String(u||"").match(/Special:FilePath\/([^?]+)/);
+  if(!m) return null;
+  try{ return decodeURIComponent(m[1]); }catch(e){ return m[1]; }
+}
 function imageFor(t){
-  if(t.image&&t.image.url) return t.image;
+  if(t.image&&t.image.url){
+    var f=fileFromSpecial(t.image.url);
+    if(f) return Object.assign({},t.image,{url:thumbUrl(f,500),fallback:t.image.url});
+    return t.image;
+  }
   const list=(DATA.defaultImages||{})[t.category]||[];
   if(!list.length) return null;
   const d=list[hash(t.sourceUrl)%list.length];
-  return {url:"https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent(d.file)+"?width=480",
+  return {url:thumbUrl(d.file,500),
+          fallback:"https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent(d.file)+"?width=640",
           credit:d.credit,license:d.license,generic:true,
           pageUrl:"https://commons.wikimedia.org/wiki/File:"+encodeURIComponent(d.file)};
 }
@@ -102,8 +155,8 @@ function cardHTML(t,i){
      <button class="expand">さらに表示</button>
      <p class="headline">${esc(t.headline)}</p>
      <a class="source" href="${esc(t.sourceUrl)}" target="_blank" rel="noopener">${esc(t.sourceName||t.sourceUrl)}</a>
-     ${img?`<figure><img ${imgAttrs} decoding="async" src="${esc(img.url)}" alt=""
-        onerror="this.closest('figure').remove()">
+     ${img?`<figure><img ${imgAttrs} decoding="async" src="${esc(img.url)}" alt="" ${img.fallback?`data-fb="${esc(img.fallback)}"`:""}
+        onerror="if(this.dataset.fb&&!this.dataset.fbTried){this.dataset.fbTried='1';this.src=this.dataset.fb;}else{this.closest('figure').remove();}">
        <figcaption>${img.generic?"イメージ画像":"画像"}: ${esc(img.credit||"")} / ${esc(img.license||"")}
        ${img.pageUrl?`・<a href="${esc(img.pageUrl)}" target="_blank" rel="noopener">Wikimedia Commons</a>`:""}</figcaption></figure>`:""}
    </div></article>`;
