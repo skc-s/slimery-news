@@ -61,7 +61,7 @@ function imageFor(t){
   const list=(DATA.defaultImages||{})[t.category]||[];
   if(!list.length) return null;
   const d=list[hash(t.sourceUrl)%list.length];
-  return {url:"https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent(d.file)+"?width=640",
+  return {url:"https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent(d.file)+"?width=480",
           credit:d.credit,license:d.license,generic:true,
           pageUrl:"https://commons.wikimedia.org/wiki/File:"+encodeURIComponent(d.file)};
 }
