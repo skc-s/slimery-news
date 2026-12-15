@@ -22,7 +22,7 @@ const store={get(k,d){try{const v=localStorage.getItem("slimery:"+k);return v?JS
 let DATA=null, genre="all", shown=0, order=null;
 let saved=store.get("saved",[]);           // 保存した話題オブジェクト配列
 let seen=new Set(store.get("seen",[]));    // 既読 sourceUrl
-let settings=Object.assign({font:"small",bg:"white",visible:null,iconColor:"#b8ecd2",photo:null},store.get("settings",{}));
+let settings=Object.assign({font:"small",bg:"gradient",visible:null,iconColor:"#b8ecd2",photo:null},store.get("settings",{}));
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 
