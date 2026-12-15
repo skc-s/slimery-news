@@ -117,6 +117,21 @@ GitHub Actions（cron UTC 22:00 / 10:00 = JST 7:00 / 19:00）
 | 漫画 | 少年ジャンプ＋ | https://shonenjumpplus.com/rss |
 | 漫画 | となりのヤングジャンプ | https://tonarinoyj.jp/rss |
 | 漫画 | コミックDAYS | https://comic-days.com/rss |
+| スポーツ | Google ニュース（スポーツ） | https://news.google.com/rss/search?q=スポーツ&hl=ja&gl=JP&ceid=JP:ja |
+| 映画 | Google ニュース（映画） | https://news.google.com/rss/search?q=映画&hl=ja&gl=JP&ceid=JP:ja |
+| 音楽 | Google ニュース（音楽） | https://news.google.com/rss/search?q=音楽&hl=ja&gl=JP&ceid=JP:ja |
+| 芸能 | Google ニュース（芸能） | https://news.google.com/rss/search?q=芸能&hl=ja&gl=JP&ceid=JP:ja |
+| 料理・グルメ | Google ニュース（グルメ） | https://news.google.com/rss/search?q=グルメ&hl=ja&gl=JP&ceid=JP:ja |
+| 旅行 | トラベル Watch | https://travel.watch.impress.co.jp/data/rss/1.0/trw/feed.rdf |
+| 旅行 | Google ニュース（旅行） | https://news.google.com/rss/search?q=旅行&hl=ja&gl=JP&ceid=JP:ja |
+| ファッション・美容 | Google ニュース（ファッション） | https://news.google.com/rss/search?q=ファッション&hl=ja&gl=JP&ceid=JP:ja |
+| ペット | Google ニュース（ペット） | https://news.google.com/rss/search?q=ペット&hl=ja&gl=JP&ceid=JP:ja |
+| 車 | カー Watch | https://car.watch.impress.co.jp/data/rss/1.0/car/feed.rdf |
+| 車 | くるまのニュース | https://kuruma-news.jp/feed/ |
+| 車 | ベストカーWeb | https://bestcarweb.jp/rss/ |
+| ホビー・おもちゃ | HOBBY Watch | https://hobby.watch.impress.co.jp/data/rss/1.0/hbw/feed.rdf |
+| ホビー・おもちゃ | Google ニュース（ホビー） | https://news.google.com/rss/search?q=ホビー&hl=ja&gl=JP&ceid=JP:ja |
+| 生活・暮らし | Google ニュース（生活） | https://news.google.com/rss/search?q=生活&hl=ja&gl=JP&ceid=JP:ja |
 
 注意: ファミ通・電撃オンライン・アニメイトタイムズ・コミックナタリー等は、
 確認時点で使えるRSSがありませんでした（404 / 人間確認ページ）。RSSの制約として、

@@ -24,6 +24,50 @@
     {
       "key": "manga",
       "label": "漫画"
+    },
+    {
+      "key": "sports",
+      "label": "スポーツ"
+    },
+    {
+      "key": "movie",
+      "label": "映画"
+    },
+    {
+      "key": "music",
+      "label": "音楽"
+    },
+    {
+      "key": "entertainment",
+      "label": "芸能"
+    },
+    {
+      "key": "food",
+      "label": "料理・グルメ"
+    },
+    {
+      "key": "travel",
+      "label": "旅行"
+    },
+    {
+      "key": "fashion",
+      "label": "ファッション・美容"
+    },
+    {
+      "key": "pet",
+      "label": "ペット"
+    },
+    {
+      "key": "car",
+      "label": "車"
+    },
+    {
+      "key": "hobby",
+      "label": "ホビー・おもちゃ"
+    },
+    {
+      "key": "life",
+      "label": "生活・暮らし"
     }
   ],
   "topics": [
@@ -532,6 +576,138 @@
         "credit": "RPI2026F1",
         "file": "RPI_Bookstore_05.png",
         "license": "CC BY-SA 4.0"
+      }
+    ],
+    "sports": [
+      {
+        "file": "Petrovskiy football stadium in SPB.jpg",
+        "credit": "Florstein (Telegram:WikiPhoto.Space)",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Soccer Stadium bleachers, Syracuse University.jpg",
+        "credit": "Kiran891",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "movie": [
+      {
+        "file": "Commodore Cinema, Stanley Road.jpg",
+        "credit": "Rodhullandemu",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Dülmen, Cinema-Center -- 2012 -- 3398.jpg",
+        "credit": "Dietmar Rabich",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "music": [
+      {
+        "file": "James Hetfield with Metallica -- 7 October 2004.jpg",
+        "credit": "DallasFletcher",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Sapporo Concert Hall Kitara-20091013-RM-122400.jpg",
+        "credit": "Ermell",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "entertainment": [
+      {
+        "file": "ABC-TV studio at Sandy Bay Road, Hobart (AB713-1-8232).jpg",
+        "credit": "Education Department (TA63)",
+        "license": "Public domain"
+      },
+      {
+        "file": "A todo o nada Chile Studio (20200130 194226).jpg",
+        "credit": "NMdUnsl",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "food": [
+      {
+        "file": "Breakfast at Tamahan Ryokan, Kyoto.jpg",
+        "credit": "MichaelMaggs",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "file": "Collage Japanese Cuisine by User-EME.png",
+        "credit": "El Mono Español",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "travel": [
+      {
+        "file": "1930s Japan Travel Poster - 01.jpg",
+        "credit": "Japanese Government Railways",
+        "license": "Public domain"
+      },
+      {
+        "file": "Illuminated white and purple facade of the office building Rohm Semiconductor in Kyoto, Japan.jpg",
+        "credit": "Basile Morin",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "fashion": [
+      {
+        "file": "2015 Chinese New Year Fashion Show, Sudirman Street, Yogyakarta, 2015-02-15 02.jpg",
+        "credit": "Crisco 1492",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Fashion Shows.jpg",
+        "credit": "Noura Alswailem",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "pet": [
+      {
+        "file": "Human–canine friendship - girl hugging her dog tightly at golden hour in Laos.jpg",
+        "credit": "Basile Morin",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Dhole(Asiatic wild dog).jpg",
+        "credit": "Davidvraju",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "car": [
+      {
+        "file": "Porsche 911, 70 Years Porsche Sports Car, Berlin (1X7A3904).jpg",
+        "credit": "Matti Blume",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Porsche 911 No 1000000, 70 Years Porsche Sports Car, Berlin (1X7A3888).jpg",
+        "credit": "Matti Blume",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "hobby": [
+      {
+        "file": "Mexican guitars and toys.jpg",
+        "credit": "Tomascastelazo",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "file": "Distler-Lokomotive, um 1950 (Foto Sp).JPG",
+        "credit": "Lothar Spurzem",
+        "license": "CC BY-SA 2.0 de"
+      }
+    ],
+    "life": [
+      {
+        "file": "Modern coastal chic interior home decor still life display.jpg",
+        "credit": "Candeadly",
+        "license": "CC BY 4.0"
+      },
+      {
+        "file": "Vogtsbauernhof - Bedroom 01.JPG",
+        "credit": "H. Zell",
+        "license": "CC BY-SA 3.0"
       }
     ]
   },
