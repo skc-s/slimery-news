@@ -336,4 +336,26 @@ async function init(){
     $("#infoBody").textContent=body;showOverlay("infoView");});
   if("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(()=>{});
 }
+// Duo 診断: 実際の窓サイズを表示（開いて縦が 869 か 951 かを確かめるため。確認できたら外す）
+(function(){
+  const d=document.createElement("div");
+  d.id="duoDiag";
+  d.style.cssText="position:fixed;left:8px;top:8px;z-index:9999;background:rgba(0,0,0,.78);color:#fff;font:12px/1.6 monospace;padding:6px 8px;border-radius:8px;pointer-events:none;white-space:pre";
+  document.body.appendChild(d);
+  const probe=document.createElement("div");
+  probe.style.cssText="position:fixed;left:-9999px;top:0;height:100dvh;width:0;pointer-events:none";
+  document.body.appendChild(probe);
+  function upd(){
+    const vv=window.visualViewport;
+    d.textContent=
+      "inner "+window.innerWidth+"x"+window.innerHeight+"\n"+
+      "visual "+(vv?Math.round(vv.width)+"x"+Math.round(vv.height):"-")+"\n"+
+      "doc "+document.documentElement.clientWidth+"x"+document.documentElement.clientHeight+"\n"+
+      "100dvh "+probe.offsetHeight+"  screen "+screen.width+"x"+screen.height;
+  }
+  upd();
+  window.addEventListener("resize",upd);
+  window.addEventListener("orientationchange",()=>setTimeout(upd,400));
+  if(window.visualViewport) window.visualViewport.addEventListener("resize",upd);
+})();
 init().catch(()=>{$("#feed").innerHTML='<div class="empty">データを読み込めなかったよ。data.json を確認してね</div>';});
