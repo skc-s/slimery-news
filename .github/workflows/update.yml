@@ -1,1 +1,52 @@
+name: スライムリー自動更新
 
+# 朝7:00 / 夜19:00 JST（cronはUTC指定: 22:00 / 10:00）
+on:
+  schedule:
+    - cron: "0 22 * * *"
+    - cron: "0 10 * * *"
+  workflow_dispatch: {} # 手動実行（動作確認用）
+
+# data.json をコミット＆プッシュするために必要
+permissions:
+  contents: write
+
+# 同時実行で競合しないようにする
+concurrency:
+  group: slimery-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: チェックアウト
+        uses: actions/checkout@v4
+
+      - name: Node.js セットアップ
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: 収集・要約して data.json を更新
+        env:
+          # キーは GitHub Secrets のみ。コード・ログには出さない
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          # モデル名は必要に応じてリポジトリ変数 GEMINI_MODEL で差し替え可能
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+        run: node scripts/update.mjs
+
+      - name: 変更があればコミット＆プッシュ
+        run: |
+          if git diff --quiet -- data.json; then
+            echo "data.json に変更なし（前号のまま）"
+            exit 0
+          fi
+          git config user.name "slimery-bot"
+          git config user.email "slimery-bot@users.noreply.github.com"
+          git add data.json
+          git commit -m "data: 号を更新 ($(TZ=Asia/Tokyo date +%F))"
+          git push
+      # 失敗した場合はこのワークフローが失敗として通知され（Actionsのデフォルト通知メール）、
+      # data.json は前回の号のまま残る。サイトが消えたり壊れたりはしない。
