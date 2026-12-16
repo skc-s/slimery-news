@@ -30,6 +30,8 @@ const store={get(k,d){try{const v=localStorage.getItem("slimery:"+k);return v?JS
 let DATA=null, genre="all", shown=0, order=null;
 let saved=store.get("saved",[]);           // 保存した話題オブジェクト配列
 let seen=new Set(store.get("seen",[]));    // 既読 sourceUrl
+let hidden=new Set(store.get("hidden",[])); // 「減らす」で隠した sourceUrl
+let muted=store.get("muted",{});           // 減らす回数 {genre:{},source:{}} 並び順ペナルティ
 let settings=Object.assign({font:"small",bg:"white",visible:null,iconColor:"#b8ecd2"},store.get("settings",{}));
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -145,6 +147,7 @@ function cardHTML(t,i){
   return `<article class="card" data-url="${esc(t.sourceUrl)}">
    <div class="leftCol"><div class="genreSlime">${slimeSVG(meta.color,meta.accessory)}</div>
      <div class="leftSpacer"></div>
+     <button class="pill hideBtn" title="この記事の表示を減らす">減らす</button>
      <button class="pill saveBtn ${isSaved(t)?"saved":""}">${isSaved(t)?"保存済":"保存"}</button>
      <button class="pill shareBtn">シェア</button></div>
    <div class="mainCol">
@@ -161,13 +164,25 @@ function cardHTML(t,i){
        ${img.pageUrl?`・<a href="${esc(img.pageUrl)}" target="_blank" rel="noopener">Wikimedia Commons</a>`:""}</figcaption></figure>`:""}
    </div></article>`;
 }
+function topicTime(t){const d=t.publishedAt||t.editionDate;const v=d?Date.parse(d+"T00:00:00+09:00"):0;return isNaN(v)?0:v;}
 function visibleTopics(){
   const vis=visibleKeys();
-  let list=[...DATA.topics,...(DATA.pool||[])].filter(t=>vis.includes(t.category));
+  const seenUrls=new Set();
+  let list=[...DATA.topics,...(DATA.pool||[])].filter(t=>{
+    if(!vis.includes(t.category)||hidden.has(t.sourceUrl)||seenUrls.has(t.sourceUrl))return false;
+    seenUrls.add(t.sourceUrl);return true;});
   if(genre!=="all") list=list.filter(t=>t.category===genre);
   if(order){const rank=new Map(order.map((u,i)=>[u,i]));
     list.sort((a,b)=>(rank.get(a.sourceUrl)??1e9)-(rank.get(b.sourceUrl)??1e9));}
-  else list.sort((a,b)=>(b.priority||0)-(a.priority||0));
+  else list.sort((a,b)=>{
+    const sa=seen.has(a.sourceUrl)?1:0, sb=seen.has(b.sourceUrl)?1:0;
+    if(sa!==sb) return sa-sb;                       // 未読が絶対に上
+    const pa=(muted.genre?.[a.category]||0)*6+(muted.source?.[a.sourceName]||0)*4;
+    const pb=(muted.genre?.[b.category]||0)*6+(muted.source?.[b.sourceName]||0)*4;
+    const scoreA=(a.priority||0)-pa, scoreB=(b.priority||0)-pb;
+    const dayA=Math.floor(topicTime(a)/86400000), dayB=Math.floor(topicTime(b)/86400000);
+    if(dayA!==dayB) return dayB-dayA;               // 新しい日付が上
+    return scoreB-scoreA;});                        // 同日は話題度（減らす分を引く）
   return list;
 }
 function renderFeed(reset=true){
@@ -218,6 +233,14 @@ function bindCards(root){
     const toggle=()=>{body.classList.toggle("open");ex.textContent=body.classList.contains("open")?"折りたたむ":"さらに表示";};
     body.addEventListener("click",()=>{if(!window.getSelection().toString())toggle();});
     ex.addEventListener("click",toggle);
+    card.querySelector(".hideBtn").addEventListener("click",()=>{
+      hidden.add(url);store.set("hidden",[...hidden].slice(-500));
+      muted.genre=muted.genre||{};muted.source=muted.source||{};
+      muted.genre[topic.category]=(muted.genre[topic.category]||0)+1;
+      if(topic.sourceName)muted.source[topic.sourceName]=(muted.source[topic.sourceName]||0)+1;
+      store.set("muted",muted);
+      card.remove();toast("この記事を減らしたよ");
+    });
     card.querySelector(".saveBtn").addEventListener("click",e=>{
       if(isSaved(topic)){saved=saved.filter(s=>s.sourceUrl!==url);}
       else saved=[topic,...saved];
@@ -238,12 +261,26 @@ function bindCards(root){
 }
 function toast(msg){const t=$("#toast");t.textContent=msg;t.classList.add("show");
   clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove("show"),1800);}
-function rotateUnread(){ // 引っ張って更新: 再収集せず未読を上へ
+let refreshing=false;
+async function rotateUnread(){ // 更新: 本当に取り直して未読群へ
+  if(refreshing)return; refreshing=true;
+  const spin=$("#refreshSpin"); spin.hidden=false;
+  const before=new Set([...(DATA?.topics||[]),...(DATA?.pool||[])].map(t=>t.sourceUrl));
+  try{
+    const res=await fetch("data.json?t="+Date.now(),{cache:"no-store"});
+    if(res.ok){DATA=await res.json();}
+    if("serviceWorker" in navigator){const reg=await navigator.serviceWorker.getRegistration();if(reg)await reg.update();}
+  }catch{}
+  order=null;genre=genre;renderTabs();
+  $("#scroller").scrollTo({top:0,behavior:"smooth"});
+  renderFeed();
   const list=visibleTopics();
-  const unread=list.filter(t=>!seen.has(t.sourceUrl)), read=list.filter(t=>seen.has(t.sourceUrl));
-  if(!unread.length){seen.clear();store.set("seen",[]);order=null;toast("最初から見直すね");}
-  else{order=[...unread,...read].map(t=>t.sourceUrl);toast("未読を上に出したよ");}
-  $("#scroller").scrollTop=0;renderFeed();
+  const unread=list.filter(t=>!seen.has(t.sourceUrl)).length;
+  const fresh=list.filter(t=>!before.has(t.sourceUrl)&&!seen.has(t.sourceUrl)).length;
+  spin.hidden=true;refreshing=false;
+  toast(fresh?`更新しました（新しい記事${fresh}件・未読${unread}件）`
+             :unread?`更新しました（未読${unread}件を上に出したよ）`
+             :"更新しました（新しい記事はまだないよ）");
 }
 function renderTabs(){
   const vis=visibleKeys();

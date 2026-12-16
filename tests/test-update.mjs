@@ -55,29 +55,28 @@ const silent = () => {};
     { candidateIndex: 99, headline: "x", summary: "s", priority: 99 },             // 不正index→除外
   ]};
   const kept = applySelectionRules("mobile", cands, out, "2026-12-15");
-  assert.equal(kept.length, 7);
-  // 噂の上限は単体でも確認（上限5件の枠内に入る構成で）
+  assert.equal(kept.length, 8);
+  // 噂の上限は単体でも確認（上限6件の枠内に入る構成で）
   const rumorKept = applySelectionRules("mobile", cands, { topics: [
     { candidateIndex: 1, headline: "b", summary: "s", priority: 95, rumor: true }] }, "2026-12-15");
   assert.equal(rumorKept[0].priority, 70);
   assert.equal(rumorKept[0].hot, false);
   assert.ok(!kept.some((t) => t.headline === "a"));
-  assert.ok(!kept.some((t) => t.headline === "j"));
   assert.equal(kept[0].sourceName, "媒体"); // 出典はRSS値そのまま
-  ok("priority下限45・噂70制限・5+2上限・出典はRSS値");
+  ok("priority下限45・噂70制限・6+2上限・出典はRSS値");
 }
 
 /* --- 号全体の超過+6 --- */
 {
   const byGenre = {};
   for (const { key } of CATEGORIES) {
-    byGenre[key] = Array.from({ length: 7 }, (_, i) => ({
+    byGenre[key] = Array.from({ length: 8 }, (_, i) => ({
       category: key, headline: `${key}${i}`, summary: "s", priority: 90 - i,
       sourceUrl: `https://example.com/${key}/${i}`,
     }));
   }
   enforceGlobalExtraCap(byGenre);
-  const extras = Object.values(byGenre).reduce((n, l) => n + Math.max(0, l.length - 5), 0);
+  const extras = Object.values(byGenre).reduce((n, l) => n + Math.max(0, l.length - 6), 0);
   assert.equal(extras, 6);
   ok("号全体の超過は+6まで");
 }
@@ -192,7 +191,7 @@ const silent = () => {};
   ok("Gemini 429は指数バックオフで再試行");
 }
 
-/* --- data.json組み立て（pool移行・上限80・id通し番号・money除去） --- */
+/* --- data.json組み立て（pool移行・上限120・id通し番号・money除去） --- */
 {
   const old = {
     editionDate: "2026-12-14",
@@ -205,7 +204,7 @@ const silent = () => {};
         tag: "その他", priority: 60, hot: false, publishedAt: null,
         sourceName: "A", sourceUrl: "https://example.com/money", image: null },
     ],
-    pool: Array.from({ length: 85 }, (_, i) => ({
+    pool: Array.from({ length: 125 }, (_, i) => ({
       id: 100 + i, category: "pc", editionDate: "2026-12-01", headline: `p${i}`, summary: "s",
       tag: "その他", priority: 50, hot: false, publishedAt: null,
       sourceName: "A", sourceUrl: `https://example.com/pool/${i}`, image: null })),
@@ -218,12 +217,12 @@ const silent = () => {};
   assert.equal(data.categories.length, 17);
   assert.ok(!data.topics.some((t) => t.category === "money"));
   assert.ok(!("money" in data.defaultImages));
-  assert.equal(data.pool.length, 80);
+  assert.equal(data.pool.length, 120);
   assert.ok(data.pool.some((t) => t.sourceUrl === "https://example.com/old"));
   const newTopic = data.topics.find((t) => t.headline === "新");
   assert.ok(newTopic.id > 184);
   validateData(data);
-  ok("assembleData（17ジャンル・pool上限80・id通し番号）+ validateData");
+  ok("assembleData（17ジャンル・pool上限120・id通し番号）+ validateData");
 }
 
 /* --- 全フロー（モックfetch: RSS→選定→重複除去→画像→書き出し） --- */

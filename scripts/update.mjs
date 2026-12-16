@@ -154,12 +154,12 @@ export const FEEDS = {
 
 export const SETTINGS = {
   minPriority: 45, // 掲載下限（弱い話題で件数を埋めない）
-  maxPerGenre: 5, // 通常のジャンル上限
+  maxPerGenre: 6, // 通常のジャンル上限
   hotThreshold: 80, // 「話題」バッジ＆超過可のしきい値
   hotExtraPerGenre: 2, // priority 80+ のジャンルごと超過上限
   hotExtraTotal: 6, // 号全体の超過上限
-  poolMax: 80, // 過去号プール上限
-  candidatesPerGenre: 40, // Geminiへ渡す候補上限（トークン節約）
+  poolMax: 120, // 過去号プール上限
+  candidatesPerGenre: 48, // Geminiへ渡す候補上限（トークン節約）
   candidateMaxAgeDays: 7, // これより古い候補は原則渡さない
   defaultModel: "gemini-3.5-flash-lite", // 環境変数 GEMINI_MODEL で差し替え可
 };

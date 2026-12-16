@@ -79,3 +79,9 @@ body[data-bg="gradient"] .overlay{background:linear-gradient(180deg,#eafff3,#e3f
 @media (min-width:900px){
   #app{max-width:720px;box-shadow:0 0 0 1px var(--border),0 12px 40px rgba(20,40,32,.12)}
 }
+
+#refreshSpin{position:sticky;top:8px;z-index:30;display:flex;align-items:center;justify-content:center;gap:8px;margin:8px auto;width:fit-content;padding:7px 16px;border-radius:999px;background:rgba(20,40,32,.9);color:#fff;font-size:12.5px}
+#refreshSpin[hidden]{display:none}
+.spinner{width:16px;height:16px;border-radius:50%;border:2.5px solid rgba(255,255,255,.35);border-top-color:#fff;animation:spin .7s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.pill.hideBtn{opacity:.75}
