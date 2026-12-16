@@ -177,12 +177,10 @@ function visibleTopics(){
   else list.sort((a,b)=>{
     const sa=seen.has(a.sourceUrl)?1:0, sb=seen.has(b.sourceUrl)?1:0;
     if(sa!==sb) return sa-sb;                       // 未読が絶対に上
-    const pa=(muted.genre?.[a.category]||0)*6+(muted.source?.[a.sourceName]||0)*4;
-    const pb=(muted.genre?.[b.category]||0)*6+(muted.source?.[b.sourceName]||0)*4;
-    const scoreA=(a.priority||0)-pa, scoreB=(b.priority||0)-pb;
+    const scoreA=(a.priority||0), scoreB=(b.priority||0);
     const dayA=Math.floor(topicTime(a)/86400000), dayB=Math.floor(topicTime(b)/86400000);
     if(dayA!==dayB) return dayB-dayA;               // 新しい日付が上
-    return scoreB-scoreA;});                        // 同日は話題度（減らす分を引く）
+    return scoreB-scoreA;});                        // 同日は話題度
   return list;
 }
 function renderFeed(reset=true){
@@ -235,10 +233,6 @@ function bindCards(root){
     ex.addEventListener("click",toggle);
     card.querySelector(".hideBtn").addEventListener("click",()=>{
       hidden.add(url);store.set("hidden",[...hidden].slice(-500));
-      muted.genre=muted.genre||{};muted.source=muted.source||{};
-      muted.genre[topic.category]=(muted.genre[topic.category]||0)+1;
-      if(topic.sourceName)muted.source[topic.sourceName]=(muted.source[topic.sourceName]||0)+1;
-      store.set("muted",muted);
       card.remove();toast("この記事を減らしたよ");
     });
     card.querySelector(".saveBtn").addEventListener("click",e=>{
