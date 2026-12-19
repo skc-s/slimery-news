@@ -124,8 +124,8 @@ const isSaved=t=>saved.some(s=>s.sourceUrl===t.sourceUrl);
 /* 保存済み設定に廃止ジャンル等が残っていても壊れないよう、現行ジャンルだけに絞る */
 function visibleKeys(){
   const keys=DATA.categories.map(c=>c.key);
-  const vis=(settings.visible||keys).filter(k=>keys.includes(k));
-  return vis.length?vis:keys;
+  if(settings.visible==null) return keys;
+  return settings.visible.filter(k=>keys.includes(k));
 }
 function houseAdHTML(ad){
   return `<article class="card houseAd">
@@ -195,7 +195,7 @@ function renderFeed(reset=true){
       html+=houseAdHTML(ad);
     }
   });
-  $("#feed").innerHTML=slice.length?html:'<div class="empty">このジャンルの話題はまだないよ</div>';
+  $("#feed").innerHTML=slice.length?html:(visibleKeys().length?'<div class="empty">このジャンルの話題はまだないよ</div>':'<div class="empty">表示するジャンルが選ばれてないよ。設定から選んでね</div>');
   $("#siteFooter").hidden=shown<list.length;
   bindCards($("#feed"));
   prefetchNextBatch();
@@ -307,8 +307,9 @@ function renderSettings(){
   $("#genreChecks").querySelectorAll("input").forEach(ch=>ch.onchange=()=>{
     let v=DATA.categories.map(c=>c.key).filter(k=>
       $("#genreChecks").querySelector(`input[data-k="${k}"]`).checked);
-    if(!v.length){ch.checked=true;toast("最低1つは表示してね");return;}
     settings.visible=v;applySettings();renderTabs();renderFeed();});
+  $("#genreNone").onclick=()=>{settings.visible=[];applySettings();renderTabs();renderFeed();renderSettings();};
+  $("#genreAll").onclick=()=>{settings.visible=DATA.categories.map(c=>c.key);applySettings();renderTabs();renderFeed();renderSettings();};
 }
 const INFO={
  notes:["注意書き","話題の要約は自動生成で、間違いを含むことがあります。正確な内容は出典元の記事で確認してください。噂・リークは未確定情報です。価格・発売日・キャンペーン条件は変わることがあります。"],
@@ -319,8 +320,7 @@ function showOverlay(id){["searchView","savedView","settingsView","infoView"].fo
 async function init(){
   DATA=await (await fetch("data.json",{cache:"no-cache"})).json();
   const validKeys=DATA.categories.map(c=>c.key);
-  if(settings.visible){settings.visible=settings.visible.filter(k=>validKeys.includes(k));
-    if(!settings.visible.length)settings.visible=null;}
+  if(settings.visible)settings.visible=settings.visible.filter(k=>validKeys.includes(k));
   saved=saved.filter(t=>validKeys.includes(t.category));store.set("saved",saved);
   if(genre!=="all"&&!validKeys.includes(genre))genre="all";
   applySettings();renderTabs();renderFeed();renderSettings();
