@@ -695,7 +695,7 @@ const url = `https://commons.wikimedia.org/w/api.php?${params}`;
           dataPath, outPath = dataPath, apiKey = process.env.GEMINI_API_KEY,
           model = process.env.GEMINI_MODEL || SETTINGS.defaultModel,
           mock = false, fetchImpl = fetch, sleepImpl = sleep, log = console.log, now = new Date(),
-          selectImpl = null, imageImpl = null,
+          selectImpl = null, imageImpl = null, genres = null,
         } = {}) {
         const editionDate = jstDateString(now);
         const oldData = JSON.parse(await readFile(dataPath, "utf8"));
@@ -703,7 +703,7 @@ const url = `https://commons.wikimedia.org/w/api.php?${params}`;
         const succeeded = new Set();
         const failures = [];
 
-        for (const { key, label} of CATEGORIES) {
+        for (const { key, label} of CATEGORIES.filter(c=>!genres||genres.includes(c.key))) {
           try {
             log(`[${label}] RSS取得中…`);
             const candidates = await collectCandidates(key, { fetchImpl, now, log});
@@ -762,9 +762,11 @@ const url = `https://commons.wikimedia.org/w/api.php?${params}`;
         const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
         const dataPath = getArg("--data") || path.join(root, "data.json");
         const outPath = getArg("--out") || dataPath;
+        const genresArg = getArg("--genres") || process.env.SLIMERY_GENRES;
+        const genres = genresArg ? genresArg.split(",").map(x=>x.trim()).filter(Boolean) : null;
         const mock = args.includes("--mock") || process.env.SLIMERY_MOCK_GEMINI === "1";
         if (mock) console.log("※モックモード（Geminiを呼ばずに全フローを確認します）");
-        runUpdate({ dataPath, outPath, mock}).catch((e) => {
+        runUpdate({ dataPath, outPath, mock, genres}).catch((e) => {
             console.error("自動更新に失敗しました:", e.message);
             process.exit(1); // Actionsの失敗通知メールでオーナーに知らせる
           });
