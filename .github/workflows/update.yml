@@ -1,17 +1,16 @@
 name: スライムリー自動更新
 
-# 朝7:00 / 夜19:00 JST（cronはUTC指定: 22:00 / 10:00）
 on:
   schedule:
     - cron: "0 22 * * *"
     - cron: "0 10 * * *"
-  workflow_dispatch: {} # 手動実行（動作確認用）
+    - cron: "0 4 * * *"
+    - cron: "0 16 * * *"
+  workflow_dispatch: {}
 
-# data.json をコミット＆プッシュするために必要
 permissions:
   contents: write
 
-# 同時実行で競合しないようにする
 concurrency:
   group: slimery-update
   cancel-in-progress: false
@@ -21,13 +20,6 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
-      # actions/checkout@v4 は使わない。このリポジトリは SHA-256 形式
-      # （コミットIDが64文字）で、actions/checkout は SHA-256 の
-      # リポジトリを取得できない既知の不具合がある
-      # （actions/checkout#1843）。チェックアウトの段階で
-      # "couldn't find remote ref <64文字のSHA>" で失敗する。
-      # 普通の git clone ならリモートと形式を交渉して取得できるので、
-      # こちらを使う。トークンは環境変数経由で渡し、ログには出ない。
       - name: チェックアウト
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -41,11 +33,14 @@ jobs:
 
       - name: 収集・要約して data.json を更新
         env:
-          # キーは GitHub Secrets のみ。コード・ログには出さない
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          # モデル名は必要に応じてリポジトリ変数 GEMINI_MODEL で差し替え可能
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
-        run: node scripts/update.mjs
+        run: |
+          if [ "${{ github.event.schedule }}" = "0 4 * * *" ] || [ "${{ github.event.schedule }}" = "0 16 * * *" ]; then
+            SLIMERY_GENRES=life,pet,entertainment,mobile,anime,manga,movie,music,food,travel node scripts/update.mjs
+          else
+            node scripts/update.mjs
+          fi
 
       - name: 変更があればコミット＆プッシュ
         run: |
@@ -58,5 +53,3 @@ jobs:
           git add data.json
           git commit -m "data: 号を更新 ($(TZ=Asia/Tokyo date +%F))"
           git push
-      # 失敗した場合はこのワークフローが失敗として通知され（Actionsのデフォルト通知メール）、
-      # data.json は前回の号のまま残る。サイトが消えたり壊れたりはしない。
