@@ -1,5 +1,5 @@
 {
-  "editionDate": "2026-12-21",
+  "editionDate": "2026-12-22",
   "categories": [
     {
       "key": "mobile",
@@ -73,9 +73,9 @@
   "topics": [
     {
       "category": "mobile",
-      "editionDate": "2026-12-21",
-      "headline": "Y!mobile、認定中古「iPhone 15」が年末年始セールで半額の3万7800円に",
-      "summary": "ソフトバンクはY!mobileオンラインストアにて、認定中古品の「iPhone 15（128GB）」を通常7万5600円から半額となる3万7800円で販売するセールを実施しています。MNPかつ「シンプル3 M／L」への加入が条件となります。\n\nえ、半額はすごくお得！最新モデルにこだわらなければ十分すぎるスペックだし、これは欲しくなる……。",
+      "editionDate": "2026-12-22",
+      "headline": "Y!mobileの「iPhone 15」認定中古品がセールで半額の3万7800円に",
+      "summary": "ソフトバンクはY!mobileオンラインストアにて、ソフトバンク認定中古品の「iPhone 15（128GB）」を通常7万5600円から半額となる3万7800円で販売しています。MNPかつ「シンプル3 M／L」での契約が対象となるので、お得にゲットしたい人はチェックしてみてね。📱",
       "tag": "セール",
       "priority": 85,
       "hot": true,
@@ -90,16 +90,30 @@
         "generic": true,
         "sourceName": "Wikimedia Commons"
       },
-      "id": 695
+      "id": 738
     },
     {
       "category": "mobile",
-      "editionDate": "2026-12-21",
-      "headline": "au、iPhone 17の下取り額を5万9400円増額して12万8700円に",
-      "summary": "auは12月17日からiPhoneの下取り価格を改定し、iPhone 17の下取り額を従来の6万9300円から5万9400円引き上げて12万8700円に増額しました。Apple公式の下取り価格よりも高い設定となっています。\n\n下取りがそんなに高くなるのはびっくり！買い替えるときの負担がぐっと軽くなるね。📱",
-      "tag": "発表",
+      "editionDate": "2026-12-22",
+      "headline": "OpenAI、映像を見ながら同時会話できる新音声モデル「GPT-Live-1.2」発表",
+      "summary": "OpenAIは、聞く・話す・見るの3つを同時にこなせる新しい音声モデル「GPT-Live-1.2」を発表しました。ライブ映像にも広げられた全二重の仕組みにより、iOS版およびAndroid版の「ChatGPT」アプリで順次提供が始まっています。",
+      "tag": "アップデート",
       "priority": 82,
       "hot": true,
+      "publishedAt": "2026-12-21",
+      "sourceName": "ケータイ Watch",
+      "sourceUrl": "https://k-tai.watch.impress.co.jp/docs/news/2166639.html",
+      "image": null,
+      "id": 739
+    },
+    {
+      "category": "mobile",
+      "editionDate": "2026-12-22",
+      "headline": "au、iPhone 17の下取り額を5万9400円増額して12万8700円に引き上げ",
+      "summary": "auは、12月17日からの価格表でiPhoneの下取り額を引き上げました。iPhone 17はこれまでの6万9300円から12万8700円へと、一気に5万9400円も大幅にアップしています。",
+      "tag": "発表",
+      "priority": 78,
+      "hot": false,
       "publishedAt": "2026-12-21",
       "sourceName": "iPhone Mania",
       "sourceUrl": "https://iphone-mania.jp/carrier-610620/",
@@ -111,84 +125,28 @@
         "generic": true,
         "sourceName": "Wikimedia Commons"
       },
-      "id": 696
+      "id": 740
     },
     {
       "category": "mobile",
-      "editionDate": "2026-12-21",
-      "headline": "OpenAI、新音声モデル「GPT-Live-1.2」発表で映像を見ながら同時会話が可能に",
-      "summary": "OpenAIは18日、聞く・話す・見るを同時にこなせる新しい音声モデル「GPT-Live-1.2」を発表しました。iOS版およびAndroid版の「ChatGPT」アプリで順次提供が始まっています。\n\nカメラの映像を見せながらお話しできるなんて、なんだか未来の相棒みたいでわくわくしちゃう……！",
-      "tag": "アップデート",
-      "priority": 80,
-      "hot": true,
-      "publishedAt": "2026-12-21",
-      "sourceName": "ケータイ Watch",
-      "sourceUrl": "https://k-tai.watch.impress.co.jp/docs/news/2166639.html",
-      "image": null,
-      "id": 697
-    },
-    {
-      "category": "mobile",
-      "editionDate": "2026-12-21",
-      "headline": "セブン-イレブン、12月26日から最大全額戻ってくる「PayPayジャンボ」を実施",
-      "summary": "PayPayは、12月26日から「セブン-イレブン新年祭」の一環として、税込700円以上決済すると1等で最大全額（上限10万ポイント）が戻ってくる「PayPayジャンボ」を開始します。実施期間は2027年1月3日までとなります。\n\n年末年始のお買い物で一等が当たったら最高だね！",
-      "tag": "キャンペーン",
-      "priority": 78,
+      "editionDate": "2026-12-22",
+      "headline": "サンワサプライ、iPad（第10世代）向けのタッチパッド付きキーボードを発売",
+      "summary": "サンワサプライは、iPad（A16／第10世代）専用のケース一体型キーボード「SKB-IP9BK」を発売しました。内蔵のUSB Type-Cコネクタで簡単に接続でき、大型タッチパッドや液体をこぼした際の排水穴なども備えてノートPCのように使えます。",
+      "tag": "発売",
+      "priority": 75,
       "hot": false,
       "publishedAt": "2026-12-21",
       "sourceName": "ITmedia Mobile",
-      "sourceUrl": "https://www.itmedia.co.jp/mobile/articles/2612/21/news072.html",
+      "sourceUrl": "https://www.itmedia.co.jp/mobile/articles/2612/21/news064.html",
       "image": {
-        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PayPay%20Securities%20logo.jpg?width=640",
-        "credit": "PayPay証券株式会社 PayPay Securities Corporation.",
-        "license": "Public domain",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:PayPay%20Securities%20logo.jpg",
-        "generic": true,
-        "sourceName": "Wikimedia Commons"
-      },
-      "id": 698
-    },
-    {
-      "category": "mobile",
-      "editionDate": "2026-12-21",
-      "headline": "ソニー、AirPods似のステム付き完全ワイヤレスイヤホンを1月7日に発表か",
-      "summary": "ソニーのインド法人が、軸（ステム）を備えた新型完全ワイヤレスイヤホンのティーザー画像を公開し、2027年1月7日の登場を予告しました。型番「YY3029」として各国の認証機関への登録も確認されています。\n\nどんなカラーやデザインになるのか今から楽しみ……！",
-      "tag": "噂",
-      "priority": 65,
-      "hot": false,
-      "publishedAt": "2026-12-21",
-      "sourceName": "iPhone Mania",
-      "sourceUrl": "https://iphone-mania.jp/goods-610628/",
-      "image": {
-        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wireless%20earbud%20vendor%20at%20Shenzhen%20Huaqiang%20Electronic%20World.jpg?width=640",
-        "credit": "Benlisquare",
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/IPad%204%2C%20model%20A1458-0869.jpg?width=640",
+        "credit": "Raimond Spekking",
         "license": "CC BY-SA 4.0",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Wireless%20earbud%20vendor%20at%20Shenzhen%20Huaqiang%20Electronic%20World.jpg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:IPad%204%2C%20model%20A1458-0869.jpg",
         "generic": true,
         "sourceName": "Wikimedia Commons"
       },
-      "id": 699
-    },
-    {
-      "category": "mobile",
-      "editionDate": "2026-12-21",
-      "headline": "2027年春発売の噂がある「iPhone 18e」、カメラデザインを巡り異なる情報が浮上",
-      "summary": "2027年春に発売されると噂されているiPhone 18eについて、背面のメインカメラ周りのデザイン予想が分かれています。iPad Proに似たカメラバンプを採用するという情報の一方で、現行モデルを踏襲する説も報じられています。\n\nデザインがどう変わるのか、今後の続報が気になるところだね！",
-      "tag": "噂",
-      "priority": 62,
-      "hot": false,
-      "publishedAt": "2026-12-20",
-      "sourceName": "iPhone Mania",
-      "sourceUrl": "https://iphone-mania.jp/iphone18-610586/",
-      "image": {
-        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mairie%2018e%20arrondissement%20Paris%207.jpg?width=640",
-        "credit": "Chabe01",
-        "license": "CC BY-SA 4.0",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Mairie%2018e%20arrondissement%20Paris%207.jpg",
-        "generic": true,
-        "sourceName": "Wikimedia Commons"
-      },
-      "id": 700
+      "id": 741
     },
     {
       "category": "pc",
@@ -1340,6 +1298,69 @@
     }
   ],
   "pool": [
+    {
+      "category": "mobile",
+      "editionDate": "2026-12-21",
+      "headline": "セブン-イレブン、12月26日から最大全額戻ってくる「PayPayジャンボ」を実施",
+      "summary": "PayPayは、12月26日から「セブン-イレブン新年祭」の一環として、税込700円以上決済すると1等で最大全額（上限10万ポイント）が戻ってくる「PayPayジャンボ」を開始します。実施期間は2027年1月3日までとなります。\n\n年末年始のお買い物で一等が当たったら最高だね！",
+      "tag": "キャンペーン",
+      "priority": 78,
+      "hot": false,
+      "publishedAt": "2026-12-21",
+      "sourceName": "ITmedia Mobile",
+      "sourceUrl": "https://www.itmedia.co.jp/mobile/articles/2612/21/news072.html",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/PayPay%20Securities%20logo.jpg?width=640",
+        "credit": "PayPay証券株式会社 PayPay Securities Corporation.",
+        "license": "Public domain",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:PayPay%20Securities%20logo.jpg",
+        "generic": true,
+        "sourceName": "Wikimedia Commons"
+      },
+      "id": 698
+    },
+    {
+      "category": "mobile",
+      "editionDate": "2026-12-21",
+      "headline": "ソニー、AirPods似のステム付き完全ワイヤレスイヤホンを1月7日に発表か",
+      "summary": "ソニーのインド法人が、軸（ステム）を備えた新型完全ワイヤレスイヤホンのティーザー画像を公開し、2027年1月7日の登場を予告しました。型番「YY3029」として各国の認証機関への登録も確認されています。\n\nどんなカラーやデザインになるのか今から楽しみ……！",
+      "tag": "噂",
+      "priority": 65,
+      "hot": false,
+      "publishedAt": "2026-12-21",
+      "sourceName": "iPhone Mania",
+      "sourceUrl": "https://iphone-mania.jp/goods-610628/",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Wireless%20earbud%20vendor%20at%20Shenzhen%20Huaqiang%20Electronic%20World.jpg?width=640",
+        "credit": "Benlisquare",
+        "license": "CC BY-SA 4.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Wireless%20earbud%20vendor%20at%20Shenzhen%20Huaqiang%20Electronic%20World.jpg",
+        "generic": true,
+        "sourceName": "Wikimedia Commons"
+      },
+      "id": 699
+    },
+    {
+      "category": "mobile",
+      "editionDate": "2026-12-21",
+      "headline": "2027年春発売の噂がある「iPhone 18e」、カメラデザインを巡り異なる情報が浮上",
+      "summary": "2027年春に発売されると噂されているiPhone 18eについて、背面のメインカメラ周りのデザイン予想が分かれています。iPad Proに似たカメラバンプを採用するという情報の一方で、現行モデルを踏襲する説も報じられています。\n\nデザインがどう変わるのか、今後の続報が気になるところだね！",
+      "tag": "噂",
+      "priority": 62,
+      "hot": false,
+      "publishedAt": "2026-12-20",
+      "sourceName": "iPhone Mania",
+      "sourceUrl": "https://iphone-mania.jp/iphone18-610586/",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mairie%2018e%20arrondissement%20Paris%207.jpg?width=640",
+        "credit": "Chabe01",
+        "license": "CC BY-SA 4.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Mairie%2018e%20arrondissement%20Paris%207.jpg",
+        "generic": true,
+        "sourceName": "Wikimedia Commons"
+      },
+      "id": 700
+    },
     {
       "category": "mobile",
       "editionDate": "2026-12-21",
@@ -3446,69 +3467,6 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1dllNcXU1bVcxbzVPM0lZa3JtMm4tU19UbnlIVHk0enhkcUpQYWtWQ3pGRjBHQ19pRnpCVEplMC04aVhXa1FRUUNTMEhVeDVRS1V3X29relhsRjdlaXFfN3JqNkFxbVpmanBhUkltSUFlZUJrbEVxdGluaFJ0VVU?oc=5",
       "image": null,
       "id": 557
-    },
-    {
-      "category": "life",
-      "editionDate": "2026-12-20",
-      "headline": "自転車カスタムのオーダーが増加中",
-      "summary": "バリエーションが豊富な自転車カスタムのオーダーが暮らしに合わせて増加中で、フレームビルダーがアドバイスを行っているよ。",
-      "tag": "ライフ",
-      "priority": 55,
-      "hot": false,
-      "publishedAt": "2026-12-20",
-      "sourceName": "Google ニュース（暮らし）",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xRDgySUJwUmVWTmhzU3lXZUJlOU8zSXlod3NuNnNVdkR6a3ZLazJhSHNzUUlsMzdyTHE1X1BxUDR5ZXZtUXFIUW1XX1ZiZGQ0RjZDUE1ZM3RzUnBkOXc0a1VyTlNZUzVxZGkzMlEwaXBzRTNVTDVsRlZob0JYRDA?oc=5",
-      "image": {
-        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/004%20Pig%20in%20trailer%20of%20a%20custom%20made%20cargo%20bicycle%20in%20Moron%2C%20Cuba.jpg?width=640",
-        "credit": "Marek Ślusarczyk ( Tupungato ) Photo portfolio",
-        "license": "CC BY 3.0",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:004%20Pig%20in%20trailer%20of%20a%20custom%20made%20cargo%20bicycle%20in%20Moron%2C%20Cuba.jpg",
-        "generic": true,
-        "sourceName": "Wikimedia Commons"
-      },
-      "id": 558
-    },
-    {
-      "category": "mobile",
-      "editionDate": "2026-12-20",
-      "headline": "10年前のiPhone 7が女子中高生の流行語大賞モノ部門で4位にランクイン",
-      "summary": "女子中高生が選ぶ「JC・JK流行語大賞2026」のモノ部門で、2016年発売の「iPhone 7」が4位に選ばれました。今の機種とは違う、少し懐かしい写真の質感が「エモい」と評判になっています。当時のモデルが今また人気を集めるなんて、なんだか面白いですね！📱",
-      "tag": "話題",
-      "priority": 65,
-      "hot": false,
-      "publishedAt": "2026-12-19",
-      "sourceName": "iPhone Mania",
-      "sourceUrl": "https://iphone-mania.jp/iphone7-610538/",
-      "image": {
-        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/IPhone%207%20and%20iPhone%207%20Plus.jpg?width=640",
-        "credit": "Maurizio Pesce from Milan, Italia",
-        "license": "CC BY 2.0",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:IPhone%207%20and%20iPhone%207%20Plus.jpg",
-        "generic": true,
-        "sourceName": "Wikimedia Commons"
-      },
-      "id": 488
-    },
-    {
-      "category": "anime",
-      "editionDate": "2026-12-20",
-      "headline": "テレ東の新アニメ枠「ドアニ」が2027年4月始動！",
-      "summary": "すごい新情報がきたよ……！テレビ東京に新しいアニメ枠「ドアニ」が2027年4月より誕生することが明らかになったよ。\n記念すべき最初の作品には「カグラバチ」と「幼稚園WARS」の2作品が決まっていて、春からのテレビタイムがもっと楽しくなりそう！📺\nドアニ",
-      "tag": "発表",
-      "priority": 85,
-      "hot": true,
-      "publishedAt": "2026-12-19",
-      "sourceName": "アニメ！アニメ！",
-      "sourceUrl": "https://animeanime.jp/article/2026/12/19/105760.html",
-      "image": {
-        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tokyo%20Underground%20logo.png?width=640",
-        "credit": "Studio Pierrot (株式会社ぴえろ)",
-        "license": "Public domain",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Tokyo%20Underground%20logo.png",
-        "generic": true,
-        "sourceName": "Wikimedia Commons"
-      },
-      "id": 496
     }
   ],
   "defaultImages": {
