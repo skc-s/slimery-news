@@ -110,6 +110,7 @@ export const FEEDS = {
     { name: "少年ジャンプ＋", url: "https://shonenjumpplus.com/rss"},
     { name: "となりのヤングジャンプ", url: "https://tonarinoyj.jp/rss"},
     { name: "コミックDAYS", url: "https://comic-days.com/rss"},
+    { name: "Google ニュース（漫画 新刊）", url: "https://news.google.com/rss/search?q=%E6%BC%AB%E7%94%BB%20%E6%96%B0%E5%88%8A&hl=ja&gl=JP&ceid=JP:ja"},
   ],
   sports: [
     { name: "Google ニュース（スポーツ）", url: "https://news.google.com/rss/search?q=%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84&hl=ja&gl=JP&ceid=JP:ja"},
@@ -149,6 +150,7 @@ export const FEEDS = {
   life: [
     { name: "Google ニュース（生活）", url: "https://news.google.com/rss/search?q=%E7%94%9F%E6%B4%BB&hl=ja&gl=JP&ceid=JP:ja"},
     { name: "Google ニュース（暮らし）", url: "https://news.google.com/rss/search?q=%E6%9A%AE%E3%82%89%E3%81%97&hl=ja&gl=JP&ceid=JP:ja"},
+    { name: "Google ニュース（家事・収納）", url: "https://news.google.com/rss/search?q=%E5%AE%B6%E4%BA%8B%20%E5%8F%8E%E7%B4%8D&hl=ja&gl=JP&ceid=JP:ja"},
   ],
 };
 
@@ -626,7 +628,8 @@ const url = `https://commons.wikimedia.org/w/api.php?${params}`;
         const oldPool = (oldData.pool || []).filter((t) => t.category!== "money");
         const topics = [];
         for (const { key} of CATEGORIES) {
-          if (succeededGenres.has(key)) topics.push(...(newByGenre[key] || []));
+          if (succeededGenres.has(key) && (newByGenre[key] || []).length) topics.push(...newByGenre[key]);
+          else if (succeededGenres.has(key)) topics.push(...oldTopics.filter((t) => t.category === key)); // 候補0件は前号保持（空表示防止）
           else topics.push(...oldTopics.filter((t) => t.category === key)); // 失敗ジャンルは前回分を保持
         }
         // id通し番号
