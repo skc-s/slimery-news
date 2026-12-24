@@ -1,5 +1,5 @@
 {
-  "editionDate": "2026-12-24",
+  "editionDate": "2026-12-25",
   "categories": [
     {
       "key": "mobile",
@@ -724,52 +724,101 @@
     },
     {
       "category": "movie",
-      "editionDate": "2026-12-24",
-      "headline": "髙橋海人さんの初主演映画『プリズム』本予告と新キャストが解禁！",
-      "summary": "これは観たい！King & Princeの髙橋海人さんが初主演を務める映画『プリズム』の本予告と本ポスターが公開され、安達祐実さん、中尾明慶さん、s**t kingzの増田昇太さんらの出演が新たに発表されたよ。映画『プリズム』🎬",
-      "tag": "発表",
-      "priority": 82,
+      "editionDate": "2026-12-25",
+      "headline": "インド映画の歴代興行収入1位『ラーマーヤナ 伝説誕生』が1月29日に日本公開決定",
+      "summary": "これはスクリーンで観るのが楽しみになる……！インド映画の歴代興行収入1位を記録した3時間28分の超大作『ラーマーヤナ 伝説誕生』が、2027年1月29日に日本公開されることが決まったよ。\nラーマーヤナ 伝説誕生\n神の化身による頂上決戦を描いた物語で、劇伴をあのハンス・ジマーが担当しているのも見逃せないポイントだね。🎥",
+      "tag": "公開",
+      "priority": 85,
       "hot": true,
       "publishedAt": "2026-12-24",
       "sourceName": "Google ニュース（映画）",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5aS1BDamd5QmdCWmpEVHl0WDJuX2E5U21hMGl3M2tqUVRxWjZWY19IVFE5eHFqd2tOcWcteHJoNnNYRUZoRGw5aXY3SGcyNGM2Nk1OTVYzWUdKaktuQkRJbFFIbjVxVVpYdm1iQ3QycEZxcDZkeVVaQW9KaUl2MUE?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE45bEpRSDZLcFJMQVFkVkhYMEhoOEFDeHM3ckhHMDZTMGV4WDMzZV9GaGlwV0ZjR3AwZkZ3WUdLS3MzSTlobjJXeE0wdHM4OHJURDE1eUNvUm5HclNHaXkzR28xQlljUXJPR0ZVTlZDV2ZHN2gxOE92dUp4dnI3SGc?oc=5",
       "image": {
-        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Antiprism17.jpg?width=640",
-        "credit": "Wikimedia Commons",
-        "license": "CC BY-SA 3.0",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Antiprism17.jpg",
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Battle%20at%20Lanka%2C%20Ramayana%2C%20Udaipur%2C%201649-53.jpg?width=640",
+        "credit": "Sahibdin",
+        "license": "Public domain",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Battle%20at%20Lanka%2C%20Ramayana%2C%20Udaipur%2C%201649-53.jpg",
         "generic": true,
         "sourceName": "Wikimedia Commons"
       },
-      "id": 960
+      "id": 1021
     },
     {
       "category": "movie",
-      "editionDate": "2026-12-24",
-      "headline": "平成仮面ライダーの映画レーベルが謎のカウントダウンを開始！",
-      "summary": "気になるね。『アギト』や『カブト』に続く「平成仮面ライダー」の映画レーベルの新作が、2027年1月16日に発表されることが分かったよ。特設ページではカウントダウンが始まっていて、どんな作品が来るのかすごくわくわくするな〜。",
+      "editionDate": "2026-12-25",
+      "headline": "実写映画『ゼルダの伝説』のオフィシャルトレーラー公開と日本公開日の変更を発表",
+      "summary": "いよいよ動く映像が見られるんだね……！実写映画『ゼルダの伝説』のオフィシャルトレーラーとポスターが公開され、日本公開日が2027年4月29日に変更されることが発表されたよ。\nゼルダの伝説\nサム・ニールらの出演も新たに明らかになって、世界観がどう実写化されるのかすごく気になっちゃうな。✨",
+      "tag": "発表",
+      "priority": 84,
+      "hot": true,
+      "publishedAt": "2026-12-24",
+      "sourceName": "Google ニュース（映画）",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZEFhZnZzWUtsWG9rZ0xzU1kxRU1lTktOU21WMzRKeTBReGFDRXFVeEkySGVHVGR4X2VsaGVUR2hJcTZlRGJxWmxPWUFhTjgtdHVpT0tzUXRpX2Y2ZDRBcEdfQWswUDFBQnJrNl94VEY3dl9sSzFxTzh4RjlrNnhHaEdMclE?oc=5",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Legend%20of%20Zelda%20Movie.png?width=640",
+        "credit": "Nintendo, Sony Pictures",
+        "license": "Public domain",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:The%20Legend%20of%20Zelda%20Movie.png",
+        "generic": true,
+        "sourceName": "Wikimedia Commons"
+      },
+      "id": 1022
+    },
+    {
+      "category": "movie",
+      "editionDate": "2026-12-25",
+      "headline": "「THE 仮面ライダークロニクル」が再始動し新作映画を1月16日に発表へ",
+      "summary": "またあの世界に浸れるのかな……。「THE 仮面ライダークロニクル」が再始動し、新作映画に関する情報が2027年1月16日に発表されることが分かったよ。\n仮面ライダークロニクル\nどんなストーリーや発表が待っているのか、今からワクワクしちゃうな。",
       "tag": "発表",
       "priority": 75,
       "hot": false,
       "publishedAt": "2026-12-24",
       "sourceName": "Google ニュース（映画）",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Sei1qcEVad29uMnNtdmVrdlFPZUhFSjBpT1lIdVJEWkhoRzJRS1Awd1dMb2RyekExWHM2bDgwczlvNGUyeU56am56bW9OOWpOZElkMWpDWFpJWW5sOHlpc3dvMFNKNDNqVHVuVkRNWnU1Y2drLVhQR0hkd0tWMUU?oc=5",
-      "image": null,
-      "id": 961
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VQU1UeEIxeUJMWENjNDNodU9sQUFlOS1ydi01YUZrWGVwZ1lUX0xoZEZiVUNBaHJpWndkNm1nZktPQUV1SDZKMEVJRldWXzh2NUE?oc=5",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cosplayer%20of%20Kamen%20Rider%20Agito%20at%20ACGHK%202022%20-%20D2T1728b.jpg?width=640",
+        "credit": "Jason Kwok",
+        "license": "CC BY-SA 4.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Cosplayer%20of%20Kamen%20Rider%20Agito%20at%20ACGHK%202022%20-%20D2T1728b.jpg",
+        "generic": true,
+        "sourceName": "Wikimedia Commons"
+      },
+      "id": 1023
     },
     {
       "category": "movie",
-      "editionDate": "2026-12-24",
-      "headline": "船越英一郎さんら出演の映画『捜査一家』が2027年春に公開決定！",
-      "summary": "豪華すぎる……！“サスペンスの帝王”と呼ばれる船越英一郎さんに加え、黒木瞳さん、北大路欣也さんら大御所キャストが勢揃いする映画『捜査一家』が2027年春に公開されることが発表されたよ。映画『捜査一家』🔍",
-      "tag": "発表",
+      "editionDate": "2026-12-25",
+      "headline": "映像監督・針生悠伺の長編デビュー作『プリズム』が第56回ロッテルダム国際映画祭に出品決定",
+      "summary": "海外の映画祭ですごいニュースが入ってきたよ！P.I.C.S. management所属の映像監督・針生悠伺による長編映画監督デビュー作『プリズム』が、第56回ロッテルダム国際映画祭に正式出品されることが決定したんだって。\nプリズム\nあわせて本予告と本ポスターも公開されていて、雰囲気を味わうだけでも引き込まれそう。🎬",
+      "tag": "映画祭",
       "priority": 72,
       "hot": false,
       "publishedAt": "2026-12-24",
       "sourceName": "Google ニュース（映画）",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53cmxPYUxXMElURERpV3hOYk9qdk8xWG11UWg3cXNIOElrSVNiRGxGNEgzSFVaX0xSMVM0YXBBR3JFZjhlRm1OSG93VXF6YTJzMXpzUDZsMGNhVlVzeUV3dE40VFRQLVNrMFJ0bUVwalFjQk8zVUtzczdMN0p3bTQ?oc=5",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1mV0xaVE5IdGd4ZlBxZnlXQzJVNFEwZ2NZcDBJNEhRRTMzS1VkQ3pfMmtjWWlJUDVybUVYWGpwNFMzU1I4Xy1KN0VIVGZVX1hQZm9hSW16Zw?oc=5",
       "image": null,
-      "id": 962
+      "id": 1024
+    },
+    {
+      "category": "movie",
+      "editionDate": "2026-12-25",
+      "headline": "BS12「年またぎ映画祭」で年末に『ジョン・ウィック』4作連日放送を実施",
+      "summary": "年末のおうち時間が一気に充実しそう……！BS12の「年またぎ映画祭」にて、年末に『ジョン・ウィック』シリーズ4作が連日放送されることが決まったよ。\nジョン・ウィック\n年始には劇場版コナンも予定されているみたいで、テレビの前から離れられなくなりそう。📺",
+      "tag": "放送",
+      "priority": 68,
+      "hot": false,
+      "publishedAt": "2026-12-24",
+      "sourceName": "Google ニュース（映画）",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9zSm1COWR5VTNhWVVPbTZTcE5fYWdQQzg2Umo2Z1Z0Q0UtSHBRdnNUSzJHNEVpb2RxcG1mWWtzRGxPZUxJZUhNY1k5VQ?oc=5",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Wick%20-%20Lucca%202017.jpg?width=640",
+        "credit": "Niccolò Caranti",
+        "license": "CC BY-SA 4.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:John%20Wick%20-%20Lucca%202017.jpg",
+        "generic": true,
+        "sourceName": "Wikimedia Commons"
+      },
+      "id": 1025
     },
     {
       "category": "music",
@@ -927,45 +976,66 @@
     },
     {
       "category": "travel",
-      "editionDate": "2026-12-24",
-      "headline": "JR東日本の新幹線も乗れる「キュン♥パス」2027年も発売！",
-      "summary": "平日限定のお得な切符が来年も出るよ。9500円の新タイプも加わって3種類から選べるようになるんだって。行くなら2〜3月の平日をチェックしなきゃ。\nJR東日本たびキュン早割パス",
-      "tag": "その他",
-      "priority": 88,
+      "editionDate": "2026-12-25",
+      "headline": "JR東日本の新幹線も乗り放題「キュンパス」2027年も発売決定",
+      "summary": "JR東日本は、9500円の「セレクト」が新設されて全3種類になった「旅せよ平日！JR東日本たびキュン♥早割パス」を2027年の2月から3月の平日限定で発売すると発表したよ。新幹線も乗り放題で使えるから、春の計画を立てるのが楽しみになるね。\n\nえきねっと限定で売り出される予定だよ。",
+      "tag": "発売",
+      "priority": 90,
       "hot": true,
       "publishedAt": "2026-12-24",
       "sourceName": "トラベル Watch",
       "sourceUrl": "https://travel.watch.impress.co.jp/docs/news/2167705.html",
       "image": {
-        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/JR-East-HQ-Building-01.jpg?width=640",
-        "credit": "Rs1421",
-        "license": "CC BY-SA 3.0",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:JR-East-HQ-Building-01.jpg",
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Series-E217%20Y7.jpg?width=640",
+        "credit": "MaedaAkihiko",
+        "license": "CC BY-SA 4.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Series-E217%20Y7.jpg",
         "generic": true,
         "sourceName": "Wikimedia Commons"
       },
-      "id": 1006
+      "id": 1026
     },
     {
       "category": "travel",
-      "editionDate": "2026-12-24",
-      "headline": "葛西臨海公園駅のすぐそばに女性専用ホテルが2月4日オープン！",
-      "summary": "舞浜や有明でのイベント遠征にぴったりな宿泊施設ができるんだって。駅からも歩いて1分だから荷物が多くても安心だね。\nホテル B4T キャビン 葛西臨海公園",
-      "tag": "その他",
-      "priority": 65,
+      "editionDate": "2026-12-25",
+      "headline": "「ユニクロ年末祭」第2弾チラシ公開、極暖カシミヤTなどが特価1990円に",
+      "summary": "ユニクロは、12月31日まで開催している今年の大型セール「ユニクロ年末祭」の第2弾チラシを公開し、極暖カシミヤTやメリノリブタートルが特価1990円、ダウンは最大6910円引きになっているよ。お出かけ用の冬服をこのお得な機会に買い揃えられるのが嬉しいな。\n\n全国の店舗とオンラインストアで実施中だよ。",
+      "tag": "セール",
+      "priority": 82,
+      "hot": true,
+      "publishedAt": "2026-12-24",
+      "sourceName": "トラベル Watch",
+      "sourceUrl": "https://travel.watch.impress.co.jp/docs/news/2167853.html",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/UNIQLO%20DOWN%20RECYCLE.jpg?width=640",
+        "credit": "Syced",
+        "license": "CC0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:UNIQLO%20DOWN%20RECYCLE.jpg",
+        "generic": true,
+        "sourceName": "Wikimedia Commons"
+      },
+      "id": 1027
+    },
+    {
+      "category": "travel",
+      "editionDate": "2026-12-25",
+      "headline": "女性専用宿泊施設「ホテル B4T キャビン 葛西臨海公園」が2月4日開業",
+      "summary": "日本ホテル株式会社は、女性専用宿泊施設「ホテル B4T キャビン 葛西臨海公園」を2027年2月4日に開業すると発表したよ。駅から徒歩1分という近さで、舞浜や有明でのイベント遠征の宿泊先にとっても便利に使えそう。\n\n東京湾岸エリアでの遊びの拠点が増えてわくわくするね。",
+      "tag": "発表",
+      "priority": 75,
       "hot": false,
       "publishedAt": "2026-12-23",
       "sourceName": "トラベル Watch",
       "sourceUrl": "https://travel.watch.impress.co.jp/docs/news/2167325.html",
       "image": {
-        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Kasai%20Rinkai%20Park%20aerialshoot.jpg?width=640",
-        "credit": "ブルーノ・プラス",
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hotel%20B4T%20Iwaki.jpg?width=640",
+        "credit": "Mister0124",
         "license": "CC BY-SA 4.0",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Kasai%20Rinkai%20Park%20aerialshoot.jpg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Hotel%20B4T%20Iwaki.jpg",
         "generic": true,
         "sourceName": "Wikimedia Commons"
       },
-      "id": 1007
+      "id": 1028
     },
     {
       "category": "fashion",
@@ -1074,59 +1144,31 @@
     },
     {
       "category": "pet",
-      "editionDate": "2026-12-24",
-      "headline": "パンどろぼうのペットシリーズ予約開始",
-      "summary": "大人気絵本『パンどろぼう』デザインのペットシリーズが新登場し、粧美堂公式オンラインストアにて予約受付が始まったよ。おうち時間がもっと楽しくなりそう〜。✨",
-      "tag": "予約",
-      "priority": 75,
-      "hot": false,
+      "editionDate": "2026-12-25",
+      "headline": "無印良品のペット用品がセール中！キャリーバッグが3000円引きに",
+      "summary": "底板以外は丸洗いできる無印良品のペット用キャリーバッグが3000円の値下げになりました。在庫限りのセールで、爪とぎベッドも990円からとお得に買えるみたい。お部屋の雰囲気に合わせやすくて嬉しいな。 🛍️",
+      "tag": "セール",
+      "priority": 82,
+      "hot": true,
+      "publishedAt": "2026-12-24",
+      "sourceName": "Google ニュース（ペット）",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vN1FBd3l6T0lsOTlKaEUzbEx0X1lHWFNwcS1aNGwzQzhkWFpUeUtCdXNsY2VtVy1DbElaZVI3dFptMTByRVljdEFDV1JLUnVDNlBqSFBvdG84X3FiYkVQTWdKbHVSTnNQU1U0WWtORzJhNXhrLURTTWxjeUk3YW8?oc=5",
+      "image": null,
+      "id": 1029
+    },
+    {
+      "category": "pet",
+      "editionDate": "2026-12-25",
+      "headline": "大人気絵本「パンどろぼう」のペットシリーズが予約スタート！",
+      "summary": "粧美堂公式オンラインストアで大人気絵本「パンどろぼう」デザインのペットシリーズの予約受付が始まりました。ペットハウスや小型犬・猫用ベッドなどが4,158円から登場していて、とってもキュートな世界観に包まれながらお昼寝できそう。 🍞",
+      "tag": "発売",
+      "priority": 80,
+      "hot": true,
       "publishedAt": "2026-12-23",
       "sourceName": "Google ニュース（ペット）",
       "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1kcHdOTHVnWVJPdzJUTG5GUkhMeU1uRjFHWEtQbDU2dHJrX0V6Q0l0YnRMMFJ6T25MalV5cEVRZHgydFZNeXBvQnpqb3NmWjZ4LVF3Q0ZMSFJkN3d3Z2RMaGtfbmVScWswR3VR?oc=5",
       "image": null,
-      "id": 1013
-    },
-    {
-      "category": "pet",
-      "editionDate": "2026-12-24",
-      "headline": "いなばペットフードがウクライナへフード支援",
-      "summary": "いなばペットフードが第6回ウクライナ犬猫PETシェルターへのフード支援を実施し、今回は29万食、累計100万食を突破したよ。たくさんのご飯が届いて安心だね。🥣",
-      "tag": "支援",
-      "priority": 70,
-      "hot": false,
-      "publishedAt": "2026-12-24",
-      "sourceName": "Google ニュース（ペット）",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HWFN0WmN3OXNManMyZWFHMDlWeEFaLWpqMzdyZng2aXlaekJwZmtKclZTTEprQmdDY0dtT19kX0lLVTRpZG42czd6d3E4cjdoR1lJWlZ6MFlYMm5rdnhYN1M2ZUJ5dw?oc=5",
-      "image": null,
-      "id": 1014
-    },
-    {
-      "category": "pet",
-      "editionDate": "2026-12-24",
-      "headline": "3COINSの折りたたみペットリュックが話題",
-      "summary": "「簡単に折りたためる」3COINSの“折りたたみペットリュック”が、愛犬や愛猫の様子を確認しやすいメッシュ窓付きで安心して使えると話題になっているよ。お出かけが便利になるね。🎒",
-      "tag": "話題",
-      "priority": 68,
-      "hot": false,
-      "publishedAt": "2026-12-24",
-      "sourceName": "Google ニュース（ペット）",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNd2daNGV6dXpoeENReU8tUFMwdmIyR0Z2YXRGSmJlSzVFTF9VR2ptS3J0Z1Z3Vk1CU29RNXBNaGd0TUV1YzdmX1AtMjVFMTdxUlJVekw1Z1VvOGRXbERwN0ttVjdJNk4tUUcwVzEteHZlOG5HVzZKeGY2UUE1cjRxUXdFNNIBiAFBVV95cUxOWWNPQVlzTzVaU3BIQWkxYWZwUXdTOXVqaE8zTzhLekg4cExROEhIOUN3VzBvcEs0U25kdDFfTnBRWThQU0FEZjMyTDJmdjZ5M19NSmcwWG1BNU9kelAtN3hYRUtNSzJtaWpERllDdmpmeGZwRGlGV3dsRjZhLVgwMkxUNXRldjhG?oc=5",
-      "image": null,
-      "id": 1015
-    },
-    {
-      "category": "pet",
-      "editionDate": "2026-12-24",
-      "headline": "ココロミルが動物用医療機器の製造業登録を取得",
-      "summary": "ココロミルが動物用医療機器の製造業登録を取得し、人間の心電図モニタリング技術を犬や猫の獣医療へ応用する取り組みを始めるよ。病気で後悔しない社会へ向けて心強いね。🩺",
-      "tag": "医療",
-      "priority": 65,
-      "hot": false,
-      "publishedAt": "2026-12-24",
-      "sourceName": "Google ニュース（ペット）",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBIa0tQY2NTdm14cmdXWFkySHZQTFVEVnBnWWcyQUhfMXZnTU9Wb2FtY0RnT0xtWEZJVi1qdjBCZndET3BCbnA1VmZicEJxckM5QS1fNlhrRUNUQlNqNFVBU2Z2eFc0UUlHTkxR?oc=5",
-      "image": null,
-      "id": 1016
+      "id": 1030
     },
     {
       "category": "car",
@@ -1186,6 +1228,120 @@
     },
     {
       "category": "life",
+      "editionDate": "2026-12-25",
+      "headline": "徳川慶喜の愛猫が箸置きに！歴史を身近に感じる老舗鋳物メーカーの試み",
+      "summary": "最後の将軍・徳川慶喜の愛猫をモチーフにした箸置きなどが、現代の暮らしの中で使える状態になって老舗鋳物メーカーから登場したよ。歴史をぐっと身近に感じられて面白いね。🚗",
+      "tag": "発売",
+      "priority": 65,
+      "hot": false,
+      "publishedAt": "2026-12-24",
+      "sourceName": "Google ニュース（暮らし）",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUcXo4N2ZJdkMtYm1pVXhpNmhWVTdhU1RZVERUa3ZtVUpCeDA3elQxR18wcG03bllTZWZkNDFfZjh2blhHNzgwZ0hYbGlTM0lhc0JDQjdweHB0Zw?oc=5",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/1867%20Osaka%20Yoshinobu%20Tokugawa.jpg?width=640",
+        "credit": "Frederick Sutton",
+        "license": "Public domain",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:1867%20Osaka%20Yoshinobu%20Tokugawa.jpg",
+        "generic": true,
+        "sourceName": "Wikimedia Commons"
+      },
+      "id": 1031
+    }
+  ],
+  "pool": [
+    {
+      "category": "movie",
+      "editionDate": "2026-12-24",
+      "headline": "髙橋海人さんの初主演映画『プリズム』本予告と新キャストが解禁！",
+      "summary": "これは観たい！King & Princeの髙橋海人さんが初主演を務める映画『プリズム』の本予告と本ポスターが公開され、安達祐実さん、中尾明慶さん、s**t kingzの増田昇太さんらの出演が新たに発表されたよ。映画『プリズム』🎬",
+      "tag": "発表",
+      "priority": 82,
+      "hot": true,
+      "publishedAt": "2026-12-24",
+      "sourceName": "Google ニュース（映画）",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5aS1BDamd5QmdCWmpEVHl0WDJuX2E5U21hMGl3M2tqUVRxWjZWY19IVFE5eHFqd2tOcWcteHJoNnNYRUZoRGw5aXY3SGcyNGM2Nk1OTVYzWUdKaktuQkRJbFFIbjVxVVpYdm1iQ3QycEZxcDZkeVVaQW9KaUl2MUE?oc=5",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Antiprism17.jpg?width=640",
+        "credit": "Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Antiprism17.jpg",
+        "generic": true,
+        "sourceName": "Wikimedia Commons"
+      },
+      "id": 960
+    },
+    {
+      "category": "movie",
+      "editionDate": "2026-12-24",
+      "headline": "平成仮面ライダーの映画レーベルが謎のカウントダウンを開始！",
+      "summary": "気になるね。『アギト』や『カブト』に続く「平成仮面ライダー」の映画レーベルの新作が、2027年1月16日に発表されることが分かったよ。特設ページではカウントダウンが始まっていて、どんな作品が来るのかすごくわくわくするな〜。",
+      "tag": "発表",
+      "priority": 75,
+      "hot": false,
+      "publishedAt": "2026-12-24",
+      "sourceName": "Google ニュース（映画）",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Sei1qcEVad29uMnNtdmVrdlFPZUhFSjBpT1lIdVJEWkhoRzJRS1Awd1dMb2RyekExWHM2bDgwczlvNGUyeU56am56bW9OOWpOZElkMWpDWFpJWW5sOHlpc3dvMFNKNDNqVHVuVkRNWnU1Y2drLVhQR0hkd0tWMUU?oc=5",
+      "image": null,
+      "id": 961
+    },
+    {
+      "category": "movie",
+      "editionDate": "2026-12-24",
+      "headline": "船越英一郎さんら出演の映画『捜査一家』が2027年春に公開決定！",
+      "summary": "豪華すぎる……！“サスペンスの帝王”と呼ばれる船越英一郎さんに加え、黒木瞳さん、北大路欣也さんら大御所キャストが勢揃いする映画『捜査一家』が2027年春に公開されることが発表されたよ。映画『捜査一家』🔍",
+      "tag": "発表",
+      "priority": 72,
+      "hot": false,
+      "publishedAt": "2026-12-24",
+      "sourceName": "Google ニュース（映画）",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53cmxPYUxXMElURERpV3hOYk9qdk8xWG11UWg3cXNIOElrSVNiRGxGNEgzSFVaX0xSMVM0YXBBR3JFZjhlRm1OSG93VXF6YTJzMXpzUDZsMGNhVlVzeUV3dE40VFRQLVNrMFJ0bUVwalFjQk8zVUtzczdMN0p3bTQ?oc=5",
+      "image": null,
+      "id": 962
+    },
+    {
+      "category": "pet",
+      "editionDate": "2026-12-24",
+      "headline": "いなばペットフードがウクライナへフード支援",
+      "summary": "いなばペットフードが第6回ウクライナ犬猫PETシェルターへのフード支援を実施し、今回は29万食、累計100万食を突破したよ。たくさんのご飯が届いて安心だね。🥣",
+      "tag": "支援",
+      "priority": 70,
+      "hot": false,
+      "publishedAt": "2026-12-24",
+      "sourceName": "Google ニュース（ペット）",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HWFN0WmN3OXNManMyZWFHMDlWeEFaLWpqMzdyZng2aXlaekJwZmtKclZTTEprQmdDY0dtT19kX0lLVTRpZG42czd6d3E4cjdoR1lJWlZ6MFlYMm5rdnhYN1M2ZUJ5dw?oc=5",
+      "image": null,
+      "id": 1014
+    },
+    {
+      "category": "pet",
+      "editionDate": "2026-12-24",
+      "headline": "3COINSの折りたたみペットリュックが話題",
+      "summary": "「簡単に折りたためる」3COINSの“折りたたみペットリュック”が、愛犬や愛猫の様子を確認しやすいメッシュ窓付きで安心して使えると話題になっているよ。お出かけが便利になるね。🎒",
+      "tag": "話題",
+      "priority": 68,
+      "hot": false,
+      "publishedAt": "2026-12-24",
+      "sourceName": "Google ニュース（ペット）",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNd2daNGV6dXpoeENReU8tUFMwdmIyR0Z2YXRGSmJlSzVFTF9VR2ptS3J0Z1Z3Vk1CU29RNXBNaGd0TUV1YzdmX1AtMjVFMTdxUlJVekw1Z1VvOGRXbERwN0ttVjdJNk4tUUcwVzEteHZlOG5HVzZKeGY2UUE1cjRxUXdFNNIBiAFBVV95cUxOWWNPQVlzTzVaU3BIQWkxYWZwUXdTOXVqaE8zTzhLekg4cExROEhIOUN3VzBvcEs0U25kdDFfTnBRWThQU0FEZjMyTDJmdjZ5M19NSmcwWG1BNU9kelAtN3hYRUtNSzJtaWpERllDdmpmeGZwRGlGV3dsRjZhLVgwMkxUNXRldjhG?oc=5",
+      "image": null,
+      "id": 1015
+    },
+    {
+      "category": "pet",
+      "editionDate": "2026-12-24",
+      "headline": "ココロミルが動物用医療機器の製造業登録を取得",
+      "summary": "ココロミルが動物用医療機器の製造業登録を取得し、人間の心電図モニタリング技術を犬や猫の獣医療へ応用する取り組みを始めるよ。病気で後悔しない社会へ向けて心強いね。🩺",
+      "tag": "医療",
+      "priority": 65,
+      "hot": false,
+      "publishedAt": "2026-12-24",
+      "sourceName": "Google ニュース（ペット）",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBIa0tQY2NTdm14cmdXWFkySHZQTFVEVnBnWWcyQUhfMXZnTU9Wb2FtY0RnT0xtWEZJVi1qdjBCZndET3BCbnA1VmZicEJxckM5QS1fNlhrRUNUQlNqNFVBU2Z2eFc0UUlHTkxR?oc=5",
+      "image": null,
+      "id": 1016
+    },
+    {
+      "category": "life",
       "editionDate": "2026-12-24",
       "headline": "無印良品のペット用品セール",
       "summary": "無印良品でペット用品3選の在庫限りセールが始まっていて、爪とぎベッドが990円から、キャリーバッグが3000円引きで買えるみたい。おうちのワンちゃんネコちゃんとの暮らしがぐっと快適になりそう！🐾",
@@ -1197,9 +1353,7 @@
       "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB2WmprcXVpN09HcDBOWXlpaGVrWjhUbUpPQ0pVVnFwWGhHSi1NVHRYWFRleXJUQ1RMc3ZvcElhaUtiWFpGck1QTG1uX18?oc=5",
       "image": null,
       "id": 1020
-    }
-  ],
-  "pool": [
+    },
     {
       "category": "mobile",
       "editionDate": "2026-12-24",
@@ -1759,27 +1913,6 @@
       "sourceUrl": "https://www.wwdjapan.com/articles/2582017",
       "image": null,
       "id": 934
-    },
-    {
-      "category": "pet",
-      "editionDate": "2026-12-24",
-      "headline": "無印良品のペット用キャリーバッグが3000円の値下げに！",
-      "summary": "無印良品のペット用キャリーバッグが3000円の値下げになり、在庫限りのセールで爪とぎベッドも990円から販売されているよ。底板以外は丸洗いできる優れもので、お出かけや日頃のお手入れがぐっとラクになるね。\n\n無印良品",
-      "tag": "セール",
-      "priority": 72,
-      "hot": false,
-      "publishedAt": "2026-12-24",
-      "sourceName": "Google ニュース（ペット）",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5vN1FBd3l6T0lsOTlKaEUzbEx0X1lHWFNwcS1aNGwzQzhkWFpUeUtCdXNsY2VtVy1DbElaZVI3dFptMTByRVljdEFDV1JLUnVDNlBqSFBvdG84X3FiYkVQTWdKbHVSTnNQU1U0WWtORzJhNXhrLURTTWxjeUk3YW8?oc=5",
-      "image": {
-        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20MUJI%20STORE%20IN%20SHENZHEN%20MIXC.jpg?width=640",
-        "credit": "Dinkun Chen",
-        "license": "CC BY-SA 4.0",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:A%20MUJI%20STORE%20IN%20SHENZHEN%20MIXC.jpg",
-        "generic": true,
-        "sourceName": "Wikimedia Commons"
-      },
-      "id": 936
     },
     {
       "category": "car",
@@ -3180,118 +3313,6 @@
         "sourceName": "Wikimedia Commons"
       },
       "id": 623
-    },
-    {
-      "category": "pc",
-      "editionDate": "2026-12-21",
-      "headline": "Microsoftが耐量子暗号への移行を「2027年末」へ再び前倒し、進むブラウザの証明書変更",
-      "summary": "Microsoftは、主要製品やサービスの耐量子暗号（PQC）への移行時期を「2027年末まで」に再び前倒しすると明らかにしました。わずか1年あまりで2回目の前倒しとなり、AIによる暗号解析の脅威などが背景にあります。\n\nセキュリティをめぐる動きが急ピッチで進んでいますね。ユーザーや管理者は早めの対応を意識しておいたほうがよさそうです。",
-      "tag": "発表",
-      "priority": 82,
-      "hot": true,
-      "publishedAt": "2026-12-21",
-      "sourceName": "ITmedia PC USER",
-      "sourceUrl": "https://www.itmedia.co.jp/pcuser/articles/2612/21/news043.html",
-      "image": {
-        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Microsoft%20argentina.jpg?width=640",
-        "credit": "Hans Roht",
-        "license": "Public domain",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Microsoft%20argentina.jpg",
-        "generic": true,
-        "sourceName": "Wikimedia Commons"
-      },
-      "id": 624
-    },
-    {
-      "category": "pc",
-      "editionDate": "2026-12-21",
-      "headline": "ノートPCの電池劣化を専用アプリで抑えられる、最大100W出力のAnker製USB充電器が8,990円で発売",
-      "summary": "アンカー・ジャパンは、専用のデスクトップアプリからノートPCの充電上限を設定できる最大100W出力のUSB Type-C充電器「Anker Laptop Charger Pro」を12月25日に発売します。直販価格は8,990円です。\n\nバッテリーの寿命を自分で細かく管理できるのは便利ですね。ノートPCを長く大切に使いたい人には助かるアイテムです。🔌",
-      "tag": "発売",
-      "priority": 78,
-      "hot": false,
-      "publishedAt": "2026-12-19",
-      "sourceName": "PC Watch",
-      "sourceUrl": "https://pc.watch.impress.co.jp/docs/news/2166067.html",
-      "image": {
-        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anker-PowerPort-40W-5-Port-USB-Ladegeraet.jpg?width=640",
-        "credit": "www.digitalpush.net",
-        "license": "CC BY 4.0",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Anker-PowerPort-40W-5-Port-USB-Ladegeraet.jpg",
-        "generic": true,
-        "sourceName": "Wikimedia Commons"
-      },
-      "id": 625
-    },
-    {
-      "category": "pc",
-      "editionDate": "2026-12-21",
-      "headline": "ASUSの16型Arm版Windowsノート「Vivobook 16」が55,000円引きの10万4,800円でセール中",
-      "summary": "Amazonにて、Snapdragon Xシリーズを搭載するASUSの16型ノートPC「Vivobook 16 X1607QA（ストレージ512GB版）」が、直近価格から5万5,000円引きの10万4,800円で販売されています。\n\n半額近くまで一気に値下がりしていて、これは驚きですね。Arm版のWindows PCを試してみたい方には良いタイミングかもしれません。",
-      "tag": "セール",
-      "priority": 76,
-      "hot": false,
-      "publishedAt": "2026-12-19",
-      "sourceName": "PC Watch",
-      "sourceUrl": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2166283.html",
-      "image": {
-        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Asus%20vivobook%20S15%20i9.jpg?width=640",
-        "credit": "Gannu03",
-        "license": "CC BY-SA 4.0",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Asus%20vivobook%20S15%20i9.jpg",
-        "generic": true,
-        "sourceName": "Wikimedia Commons"
-      },
-      "id": 626
-    },
-    {
-      "category": "pc",
-      "editionDate": "2026-12-21",
-      "headline": "OneNoteのデザインが刷新され既定フォントが「Aptos」に、Copilot機能も強化",
-      "summary": "米Microsoftは12月8日（現地時間）、Windows版とiPad版の「Microsoft OneNote」のデザイン刷新とCopilotの新機能を発表しました。まずは「Microsoft 365 Insider」向けに展開されています。\n\n見た目が新しくなるだけでなく、フォントが変わるだけでも雰囲気が新鮮になりますね。使い勝手の変化が楽しみです。",
-      "tag": "アップデート",
-      "priority": 75,
-      "hot": false,
-      "publishedAt": "2026-12-21",
-      "sourceName": "窓の杜",
-      "sourceUrl": "https://forest.watch.impress.co.jp/docs/news/2165609.html",
-      "image": {
-        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Microsoft%20OneNote%202007.png?width=640",
-        "credit": "Microsoft",
-        "license": "CC BY-SA 4.0",
-        "pageUrl": "https://commons.wikimedia.org/wiki/File:Microsoft%20OneNote%202007.png",
-        "generic": true,
-        "sourceName": "Wikimedia Commons"
-      },
-      "id": 627
-    },
-    {
-      "category": "game",
-      "editionDate": "2026-12-23",
-      "headline": "実写映画「ゼルダの伝説」トレイラー初公開、日本公開は2027年4月29日に決定",
-      "summary": "映画の最初の映像がお披露目されたね。\n\n日本での劇場公開日は予定より1日早まって2027年4月29日になるみたい。ガノンドロフやローム王のキャストも分かって、ぐっと楽しみになってきた！🎞️",
-      "tag": "発表",
-      "priority": 92,
-      "hot": true,
-      "publishedAt": "2026-12-22",
-      "sourceName": "4Gamer.net",
-      "sourceUrl": "https://www.4gamer.net/games/015/G101542/20261222058/",
-      "image": null,
-      "id": 770
-    },
-    {
-      "category": "manga",
-      "editionDate": "2026-12-23",
-      "headline": "「コロコロイチバン！」が休刊、22年の歴史に幕を閉じる",
-      "summary": "児童向け雑誌「コロコロイチバン！」が休刊となり、22年の歴史に幕を下ろしました。長年誌面を支えてきた曽山一寿氏や山本サトシ氏ら漫画家からも惜しむ声が寄せられ、それぞれの思い出が綴られています。\n\n一つの雑誌の区切りをしみじみと感じる……。",
-      "tag": "発表",
-      "priority": 82,
-      "hot": true,
-      "publishedAt": "2026-12-23",
-      "sourceName": "Google ニュース（漫画）",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBIaW1odEdTZ08yRTRacmpULTNtaFNIdC1vYnlxLWR0YjFUbmxHUVh2NXJFQ1Vyb2ExQjVFM2owaUVPNzVsc2FvRzY1VWYwOUJKalZqX1hvbVk0RVFTU3ZqSEpNX0VQbEdqWl9DZDN6ZF8tOW9Qc2RWeTBraUt6YW8?oc=5",
-      "image": null,
-      "id": 776
     }
   ],
   "defaultImages": {
