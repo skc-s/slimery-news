@@ -629,8 +629,11 @@ const url = `https://commons.wikimedia.org/w/api.php?${params}`;
         const topics = [];
         for (const { key} of CATEGORIES) {
           if (succeededGenres.has(key) && (newByGenre[key] || []).length) topics.push(...newByGenre[key]);
-          else if (succeededGenres.has(key)) topics.push(...oldTopics.filter((t) => t.category === key)); // 候補0件は前号保持（空表示防止）
-          else topics.push(...oldTopics.filter((t) => t.category === key)); // 失敗ジャンルは前回分を保持
+          else {
+            // 候補0件・失敗時は前号を保持。前号も空なら過去号poolから直近分を戻す（空表示防止）
+            const retained = oldTopics.filter((t) => t.category === key);
+            topics.push(...(retained.length ? retained : oldPool.filter((t) => t.category === key).slice(0, 3)));
+          }
         }
         // id通し番号
         let nextId = Math.max(0,...oldTopics.map((t) => t.id || 0),...oldPool.map((t) => t.id || 0)) + 1;
