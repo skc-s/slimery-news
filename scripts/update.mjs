@@ -150,6 +150,8 @@ export const FEEDS = {
   life: [
     { name: "Google ニュース（生活）", url: "https://news.google.com/rss/search?q=%E7%94%9F%E6%B4%BB&hl=ja&gl=JP&ceid=JP:ja"},
     { name: "Google ニュース（暮らし）", url: "https://news.google.com/rss/search?q=%E6%9A%AE%E3%82%89%E3%81%97&hl=ja&gl=JP&ceid=JP:ja"},
+    { name: "ROOMIE", url: "https://www.roomie.jp/feed"},
+    { name: "ライフハッカー", url: "https://www.lifehacker.jp/feed/index.xml"},
     { name: "Google ニュース（家事・収納）", url: "https://news.google.com/rss/search?q=%E5%AE%B6%E4%BA%8B%20%E5%8F%8E%E7%B4%8D&hl=ja&gl=JP&ceid=JP:ja"},
   ],
 };
