@@ -381,7 +381,10 @@ ${list}`;
             }
             throw lastError;
           }
-          if (!res.ok) throw new Error(`Gemini HTTP ${res.status}`);
+          if (!res.ok) {
+            const body = await res.text().catch(() => "");
+            throw new Error(`Gemini HTTP ${res.status}: ${body.slice(0, 500)}`);
+          }
           const data = await res.json();
           const text = data?.candidates?.[0]?.content?.parts?.map((p) => p.text || "").join("") || "";
           if (!text) throw new Error("Geminiの応答が空でした");
